@@ -1,0 +1,53 @@
+{
+  "run_id": "run2",
+  "round": 2,
+  "blind_map": {
+    "Ep2_Idea_A": "player_3",
+    "Ep2_Idea_B": "player_0",
+    "Ep2_Idea_C": "player_4",
+    "Ep2_Idea_D": "player_2",
+    "Ep2_Idea_E": "player_1"
+  },
+  "proposals": {
+    "player_0": {
+      "version": "v2",
+      "blind_id": "Ep2_Idea_B",
+      "title": "SpecBound-Polar5 (Exact Holder-Frobenius Spectral Polar-5)",
+      "idea": "Replaces lagging bf16 power iteration with the exact, zero-lag spectral-norm upper bound min(||X||_F, sqrt(||X||_1 * ||X||_inf)) computed in float32 scalar precision (margin=1.03), guaranteeing sigma_1(X_0) <= 0.971 < 1.0 before a pure non-stationary 5-step Polar quintic in bf16.",
+      "changes_summary": "Eliminated the v1 step-81 NaN/Inf divergence via zero-lag Holder-Frobenius spectral upper bound in fp32 and removed the ad-hoc 0.08 residual blend.",
+      "code_file": "results/run2/code/player_0_v2.py"
+    },
+    "player_1": {
+      "version": "v2",
+      "blind_id": "Ep2_Idea_E",
+      "title": "MARS-Polar v2 (FP32 Variance-Reduced Nesterov + Polar-5 Schedule)",
+      "idea": "Maintains previous-gradient and momentum buffers in fp32, forms sync-free norm-bounded MARS/STORM variance-reduced gradient g_vr into Nesterov lookahead momentum, and projects via a verified non-stationary 5-step quintic Polar schedule.",
+      "changes_summary": "Moved state buffers to fp32, restored Nesterov lookahead, and upgraded static NS5 to a staged non-stationary 5-step quintic Polar schedule.",
+      "code_file": "results/run2/code/player_1_v2.py"
+    },
+    "player_2": {
+      "version": "v2",
+      "blind_id": "Ep2_Idea_D",
+      "title": "DualPolar (EMA Row/Col Preconditioned Non-Stationary Polar Descent)",
+      "idea": "Accumulates Nesterov momentum in raw Euclidean metric, applies lightweight O(m+n) EMA-smoothed factored row+col second-moment preconditioning post-momentum, projects via non-stationary 5-step polar quintic, and calibrates step norm against sqrt(min(m, n)).",
+      "changes_summary": "Replaced stateless row-RMS and W_0-anchored LAMB with EMA row+col post-momentum preconditioning, polar-norm calibration, and non-stationary 5-step polar quintic.",
+      "code_file": "results/run2/code/player_2_v2.py"
+    },
+    "player_3": {
+      "version": "v2",
+      "blind_id": "Ep2_Idea_A",
+      "title": "CurvaPolar-PB",
+      "idea": "Reformulates innovation-curvature preconditioning as a symmetric Riemannian metric pullback D^{-1/2} Polar(D^{-1/2} M_nest) with unit-RMS LM-damped metric D in fp32 and 1.02 Frobenius safety margin.",
+      "changes_summary": "Replaced one-sided pre-projection division with symmetric metric pullback D^{-1/2} Polar(D^{-1/2} M_nest) in fp32 and raised NS Frobenius safety margin to 1.02.",
+      "code_file": "results/run2/code/player_3_v2.py"
+    },
+    "player_4": {
+      "version": "v2",
+      "blind_id": "Ep2_Idea_C",
+      "title": "AdanPolar v2 (Norm-Clipped Gradient-Difference + Polar Express)",
+      "idea": "Preserves v1's rotationally equivariant Adan lookahead and 5-step Polar Express in fp32 while adding sync-free Frobenius norm clipping on (g_t - g_{t-1}) <= 2.0*||g_t|| and conservative beta2=0.06 for long-horizon stability.",
+      "changes_summary": "Added sync-free Frobenius norm clipping (diff_clip=2.0) on gradient differences and lowered beta2 from 0.08 to 0.06.",
+      "code_file": "results/run2/code/player_4_v2.py"
+    }
+  }
+}

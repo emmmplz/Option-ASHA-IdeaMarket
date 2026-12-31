@@ -1,0 +1,47 @@
+{
+  "round": 2,
+  "blind_map": {
+    "Idea_R2_A": "player_4",
+    "Idea_R2_B": "player_1",
+    "Idea_R2_C": "player_3",
+    "Idea_R2_D": "player_0",
+    "Idea_R2_E": "player_2"
+  },
+  "proposals": {
+    "player_0": {
+      "version": "v2",
+      "blind_id": "Idea_R2_D",
+      "title": "EQ-Muon v2 (Symmetric-Pullback Polar-5 Muon)",
+      "changes": "Added the symmetric dual-metric pullback D_r @ polar(D_r @ U @ D_c) @ D_c with damped inverse-fourth-root factors (effective total exponent -0.5, eq_tau=0.05) to guarantee strict descent (<U, update> = ||D_r U D_c||_* > 0) for general momentum directions. Increased Frobenius normalization safety margin from 1.01 to 1.03 to prevent bf16 overshoot during early high-slope quintic steps. Eliminated the XPU wall-clock timeout by removing redundant float32 casts in both paths, cancelling bias correction via mean-normalization, replacing pow() with chained sqrt().rsqrt(), amortizing row/col variance refreshes every 4 steps after warmup, and running the 5-step Polar quintic matmuls in native bf16.",
+      "code_file": "results/run1/code/player_0_v2.py"
+    },
+    "player_1": {
+      "version": "v2",
+      "blind_id": "Idea_R2_B",
+      "title": "KF-Muon v2 (Polar-Scheduled Kronecker-Factored Optimizer)",
+      "changes": "Replaced the static 5-step Muon Newton-Schulz coefficients with a verified non-stationary 5-step quintic Polar schedule (3x Muon lift -> transition -> classic quintic polish) that cuts singular-value spread on [0.01, 1.0] from 0.3649 to 0.0081 while keeping the same safe 1.2024 peak and curbing 0.005 tail overshoot. Tightened metric clamp bounds from [0.05, 20.0] to [0.2, 5.0] to prevent late-stage noise amplification in low-norm rows/columns, and moved the double-sided pre/post scaling and Frobenius norm matching into fp32 to eliminate bfloat16 rounding drift while keeping the 5 matrix multiplies in native dtype.",
+      "code_file": "results/run1/code/player_1_v2.py"
+    },
+    "player_2": {
+      "version": "v2",
+      "blind_id": "Idea_R2_E",
+      "title": "CMuon-NS+ (Cautious Preconditioned Non-Stationary Muon)",
+      "changes": "Moved soft cautious gradient-agreement gating (floor raised from 0.25 to 0.35) before Newton-Schulz orthogonalization so the final update preserves a clean polar-factor singular spectrum rather than distorting it post-hoc, and replaced the stationary quintic coefficients with a sharper non-stationary 5-step schedule mapping [0.01, 1.0] into [0.978, 1.019] at zero extra FLOPs (with lr adjusted to 0.017 to match Muon's effective step scale). Removed the redundant post-NS cosine trust dampening to eliminate over-damping risk and extra norm reductions, and added lightweight O(m+n) factored row/column second-moment preconditioning (tempered exponent 0.25) prior to orthogonalization to better condition skewed neuron/channel gradient scales.",
+      "code_file": "results/run1/code/player_2_v2.py"
+    },
+    "player_3": {
+      "version": "v2",
+      "blind_id": "Idea_R2_C",
+      "title": "PolarTrust-EQ",
+      "changes": "Replaced v1's global scalar SNR gate with lightweight O(m+n) factored row/column second-moment EMAs to perform pre-NS diagonal RMS equilibration (compressing row/col anisotropy before polar projection) and row-wise structural SNR trust-region gating (damping oscillating output channels individually while reusing r_ema). Replaced standard stationary 5-step Newton-Schulz with a sharper non-stationary 5-step Polar Express quintic schedule that maps singular values in [0.005, 1.0] into [0.859, 1.141] with zero extra matmuls and strict bfloat16 stability (max intermediate < 2.0). Retained the zero-sync relative-norm trust-region cap and cautious decoupled weight decay for generalization stability and XPU speed.",
+      "code_file": "results/run1/code/player_3_v2.py"
+    },
+    "player_4": {
+      "version": "v2",
+      "blind_id": "Idea_R2_A",
+      "title": "PrismMD v2 (Polar-Express Retraction + Outer RMS Calibration + Annealed Sign Mirror)",
+      "changes": "Moved diagonal RMS preconditioning outside the Newton-Schulz retraction as a gentle bounded post-polar pullback (ratio clamped to [0.25, 4.0], exponent -0.20) so the polar step operates on raw Nesterov momentum and preserves rotational invariance and the exact descent property. Replaced the stationary Muon quintic coefficients with a tighter non-stationary 5-step Polar Express schedule (with 1.01 spectral safety factor) that maps singular values in [0.01, 1.0] into [0.86, 1.14] with peak < 2.0. Lowered and exponentially annealed the smooth tanh sign mirror blend from 0.15 down to 0.04 (tau=400 steps, gamma=1.25) instead of a fixed 0.25 mix to sharpen cross-entropy calibration while keeping strong early classification accuracy.",
+      "code_file": "results/run1/code/player_4_v2.py"
+    }
+  }
+}

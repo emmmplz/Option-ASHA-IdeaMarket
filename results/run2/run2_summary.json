@@ -1,0 +1,141 @@
+{
+  "run_id": "run2",
+  "groups": {
+    "G0_AdamW": {
+      "test_loss_mean": 0.65628,
+      "search_steps": 0
+    },
+    "G0_Muon": {
+      "test_loss_mean": 0.631696,
+      "val_loss_mean": 0.601248,
+      "search_steps": 0
+    },
+    "G4_free_peer_review": {
+      "selected": "player_3_v2 (CurvaPolar-PB, no rollback)",
+      "search_steps": 8200,
+      "candidate_id": "run2_player_3_v2_r3_g4",
+      "player_id": "player_3",
+      "version_id": "v2",
+      "ok": true,
+      "val_loss_mean": 0.593139,
+      "val_loss_std": 0.002418,
+      "test_loss_mean": 0.623151,
+      "test_loss_std": 0.004595,
+      "test_acc_mean": 0.78182,
+      "test_losses_per_seed": [
+        0.619699,
+        0.629644,
+        0.620109
+      ],
+      "total_elapsed_sec": 797.21,
+      "delta_vs_muon_test": -0.008545
+    },
+    "G5_vanilla_ideamarket": {
+      "selected": "player_4_v2 (AdanPolar v2, no rollback)",
+      "search_steps": 8200,
+      "candidate_id": "run2_player_4_v2_r3_g5",
+      "player_id": "player_4",
+      "version_id": "v2",
+      "ok": true,
+      "val_loss_mean": 0.606951,
+      "val_loss_std": 0.001741,
+      "test_loss_mean": 0.63359,
+      "test_loss_std": 0.003692,
+      "test_acc_mean": 0.777995,
+      "test_losses_per_seed": [
+        0.628438,
+        0.636901,
+        0.635431
+      ],
+      "total_elapsed_sec": 777.956,
+      "delta_vs_muon_test": 0.001894
+    },
+    "G6_asha_only": {
+      "selected": "player_4_v1 (AdanPolar v1, rescued by VersionTree rollback)",
+      "search_steps": 6200,
+      "candidate_id": "run2_player_4_v1_r3_g6_g8_g9",
+      "player_id": "player_4",
+      "version_id": "v1",
+      "ok": true,
+      "val_loss_mean": 0.602771,
+      "val_loss_std": 0.004789,
+      "test_loss_mean": 0.630077,
+      "test_loss_std": 0.003066,
+      "test_acc_mean": 0.777913,
+      "test_losses_per_seed": [
+        0.626606,
+        0.629561,
+        0.634063
+      ],
+      "total_elapsed_sec": 755.815,
+      "delta_vs_muon_test": -0.001619
+    },
+    "G8_option_asha_full": {
+      "selected": "player_4_v1 (AdanPolar v1, rescued by VersionTree rollback)",
+      "search_steps": 6200,
+      "candidate_id": "run2_player_4_v1_r3_g6_g8_g9",
+      "player_id": "player_4",
+      "version_id": "v1",
+      "ok": true,
+      "val_loss_mean": 0.602771,
+      "val_loss_std": 0.004789,
+      "test_loss_mean": 0.630077,
+      "test_loss_std": 0.003066,
+      "test_acc_mean": 0.777913,
+      "test_losses_per_seed": [
+        0.626606,
+        0.629561,
+        0.634063
+      ],
+      "total_elapsed_sec": 755.815,
+      "delta_vs_muon_test": -0.001619
+    },
+    "G9_persistent_3ep": {
+      "selected": "player_4_v1 (AdanPolar v1, rescued by VersionTree rollback)",
+      "search_steps": 6200,
+      "candidate_id": "run2_player_4_v1_r3_g6_g8_g9",
+      "player_id": "player_4",
+      "version_id": "v1",
+      "ok": true,
+      "val_loss_mean": 0.602771,
+      "val_loss_std": 0.004789,
+      "test_loss_mean": 0.630077,
+      "test_loss_std": 0.003066,
+      "test_acc_mean": 0.777913,
+      "test_losses_per_seed": [
+        0.626606,
+        0.629561,
+        0.634063
+      ],
+      "total_elapsed_sec": 755.815,
+      "delta_vs_muon_test": -0.001619
+    }
+  },
+  "h1_version_tree_stats": {
+    "n_revisions": 5,
+    "n_rollbacks": 2,
+    "rollback_rate": 0.4,
+    "raw_v2_improvement_rate": 0.6,
+    "monotonic_non_degradation_rate_with_vt": 1.0,
+    "adanpolar_rollback_gain_test_loss": 0.003513
+  },
+  "market_calibration": {
+    "r2_ex_ante_brier_score": 0.18504,
+    "g8_abandonment_events_count": 7,
+    "g9_abandonment_events_count": 7,
+    "g8_critic_capitals_after_run2": {
+      "critic_00": 312.71,
+      "critic_01": 295.57,
+      "critic_02": 267.92,
+      "critic_03": 205.83,
+      "critic_04": 224.38
+    },
+    "g9_critic_capitals_after_run2": {
+      "critic_00": 580.15,
+      "critic_01": 500.87,
+      "critic_02": 344.48,
+      "critic_03": 201.87,
+      "critic_04": 206.23
+    }
+  }
+}

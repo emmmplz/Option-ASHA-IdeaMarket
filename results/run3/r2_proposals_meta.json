@@ -1,0 +1,48 @@
+{
+  "run_id": "run3",
+  "round": 2,
+  "blind_map": {
+    "Ep3_Idea_A": "player_2",
+    "Ep3_Idea_B": "player_4",
+    "Ep3_Idea_C": "player_0",
+    "Ep3_Idea_D": "player_3",
+    "Ep3_Idea_E": "player_1"
+  },
+  "proposals": {
+    "player_0": {
+      "version": "v2",
+      "blind_id": "Ep3_Idea_C",
+      "title": "AlignMuon v2 (Fast-Lift Polar-5 with 1.03 Safety Margin)",
+      "changes": "Removed noisy raw-gradient cosine gate and allocation overhead; switched to FastLift-Polar5 quintic schedule with 1.03 Frobenius safety margin in bf16.",
+      "code_file": "results/run3/code/player_0_v2.py"
+    },
+    "player_1": {
+      "version": "v2",
+      "blind_id": "Ep3_Idea_E",
+      "title": "LionPolar v2 (Pre-Polar Cautious Dual-Rate Orthogonal Descent)",
+      "changes": "Moved soft cautious directional-agreement mask before 5-step quintic Polar projection to preserve exact orthogonality; dropped wide [0.4, 1.4] cosine scalar.",
+      "code_file": "results/run3/code/player_1_v2.py"
+    },
+    "player_2": {
+      "version": "v2",
+      "blind_id": "Ep3_Idea_A",
+      "title": "PullbackPolar-CWD (Symmetric Variance-Pullback Polar Descent)",
+      "changes": "Replaced untempered Adam normalization with exact symmetric Kronecker pullback D_r^{-1} PolarExpress(D_r^{-1} u_t D_c^{-1}) D_c^{-1} (exp=0.20, floor=0.10) + Nesterov momentum in bf16.",
+      "code_file": "results/run3/code/player_2_v2.py"
+    },
+    "player_3": {
+      "version": "v2",
+      "blind_id": "Ep3_Idea_D",
+      "title": "PolarBB-EQ",
+      "changes": "Smoothed ratio-of-EMAs Barzilai-Borwein estimator with geometric-mean cross-layer normalization (power=0.30, clamp=[0.75,1.35]) + lightweight O(m+n) row/col RMS equilibration.",
+      "code_file": "results/run3/code/player_3_v2.py"
+    },
+    "player_4": {
+      "version": "v2",
+      "blind_id": "Ep3_Idea_B",
+      "title": "ChronoPolar v2 (Dual-Timescale Nesterov-Polar Descent)",
+      "changes": "Added explicit Nesterov lookahead, blended unnormalized fast/slow EMAs (0.85/0.95) directly on gradient scale, and strictly clamped w_fast to [0, 1].",
+      "code_file": "results/run3/code/player_4_v2.py"
+    }
+  }
+}

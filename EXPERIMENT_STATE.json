@@ -1,0 +1,26 @@
+{
+  "project": "Option-ASHA IdeaMarket v2 (Benchmark A Focused Validation)",
+  "hardware": "Intel Arc A750 (torch.xpu, ideamarket-xpu)",
+  "status": "ALL_PHASES_COMPLETE",
+  "completed_phases": [
+    "phase1_go_nogo_gate",
+    "phase2_run1_complete",
+    "phase2_run2_complete",
+    "phase2_run3_complete",
+    "phase5_cross_episode_statistics_and_figures_complete"
+  ],
+  "deliverables": {
+    "final_report_json": "results/phase5_final_report.json",
+    "run_summaries": [
+      "results/run1/run1_summary.json",
+      "results/run2/run2_summary.json",
+      "results/run3/run3_summary.json"
+    ],
+    "figures": [
+      "results/figures/fig1_group_performance_vs_compute.png",
+      "results/figures/fig2_version_tree_rollback.png",
+      "results/figures/fig3_g9_persistent_capital.png",
+      "results/figures/fig4_market_dynamics_and_calibration.png"
+    ]
+  }
+}

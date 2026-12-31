@@ -1,0 +1,48 @@
+{
+  "run_id": "run2",
+  "round": 1,
+  "blind_map": {
+    "Ep2_Idea_A": "player_3",
+    "Ep2_Idea_B": "player_0",
+    "Ep2_Idea_C": "player_4",
+    "Ep2_Idea_D": "player_2",
+    "Ep2_Idea_E": "player_1"
+  },
+  "proposals": {
+    "player_0": {
+      "version": "v1",
+      "blind_id": "Ep2_Idea_B",
+      "title": "PowerSpec-Muon (Rayleigh-Quotient Spectral-Norm Damped Polar)",
+      "idea": "Tracks the leading singular value via warm-started 1-step Rayleigh-quotient power iteration (||X^T X v|| / ||X v||) with 6% safety margin and Frobenius floor, avoiding 1/sqrt(rank) shrinkage before a non-stationary 5-step Polar quintic, plus a zero-matmul hybrid residual (1-damp)*Polar(X_0) + damp*X_0.",
+      "code_file": "results/run2/code/player_0_v1.py"
+    },
+    "player_1": {
+      "version": "v1",
+      "blind_id": "Ep2_Idea_E",
+      "title": "MARS-Polar (Variance-Reduced Momentum + Polar Orthogonalization)",
+      "idea": "Integrates a single-pass MARS/STORM gradient-difference correction with sync-free norm clipping relative to ||g_t|| into an EMA momentum buffer before 5-step Newton-Schulz polar orthogonalization.",
+      "code_file": "results/run2/code/player_1_v1.py"
+    },
+    "player_2": {
+      "version": "v1",
+      "blind_id": "Ep2_Idea_D",
+      "title": "PolarLAMB (Channel-Normalized Layerwise Trust-Ratio Polar Descent)",
+      "idea": "Combines stateless damped row-RMS channel balancing (exp 0.25) prior to Nesterov momentum and 5-step NS with a LAMB-style layerwise trust ratio anchored to each layer's initial Frobenius norm (||W_t||_F / ||W_0||_F)^0.5 clamped to [0.5, 2.0].",
+      "code_file": "results/run2/code/player_2_v1.py"
+    },
+    "player_3": {
+      "version": "v1",
+      "blind_id": "Ep2_Idea_A",
+      "title": "CurvaPolar",
+      "idea": "Tracks gradient-innovation variance EMA((g_t - m_{t-1})^2) and applies scale-invariant Levenberg-Marquardt damped preconditioning m_nest / (sqrt(h_hat) + 0.5*mean(sqrt(h_hat))) before a non-stationary 5-step Polar Express projection.",
+      "code_file": "results/run2/code/player_3_v1.py"
+    },
+    "player_4": {
+      "version": "v1",
+      "blind_id": "Ep2_Idea_C",
+      "title": "AdanPolar (Gradient-Difference Nesterov + 5-Step Polar Express)",
+      "idea": "Maintains EMAs of gradient g_t and gradient difference (g_t - g_{t-1}) to form rotationally equivariant Adan lookahead u_t = m_t + (1-beta2)*v_t prior to 5-step non-stationary Polar Express orthogonalization.",
+      "code_file": "results/run2/code/player_4_v1.py"
+    }
+  }
+}

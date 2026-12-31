@@ -1,0 +1,113 @@
+{
+  "run_id": "run1",
+  "groups": {
+    "G0_AdamW": {
+      "test_loss_mean": 0.65628,
+      "search_steps": 0
+    },
+    "G0_Muon": {
+      "test_loss_mean": 0.631696,
+      "val_loss_mean": 0.601248,
+      "search_steps": 0
+    },
+    "G4_free_peer_review": {
+      "selected": "player_2_v2 (CMuon-NS+)",
+      "search_steps": 8200,
+      "candidate_id": "player_2_v2_r3_g4_g6",
+      "player_id": "player_2",
+      "version_id": "v2",
+      "ok": true,
+      "val_loss_mean": 0.585287,
+      "val_loss_std": 0.003775,
+      "test_loss_mean": 0.615045,
+      "test_loss_std": 0.002836,
+      "test_acc_mean": 0.781331,
+      "test_losses_per_seed": [
+        0.611246,
+        0.615834,
+        0.618056
+      ],
+      "total_elapsed_sec": 909.579,
+      "delta_vs_muon_test": -0.016651
+    },
+    "G5_vanilla_ideamarket": {
+      "selected": "player_1_v2 (KF-Muon v2, no rollback)",
+      "search_steps": 8200,
+      "candidate_id": "player_1_v2_r3_g5",
+      "player_id": "player_1",
+      "version_id": "v2",
+      "ok": true,
+      "val_loss_mean": 0.601068,
+      "val_loss_std": 0.003649,
+      "test_loss_mean": 0.629791,
+      "test_loss_std": 0.001626,
+      "test_acc_mean": 0.774902,
+      "test_losses_per_seed": [
+        0.629132,
+        0.632029,
+        0.628213
+      ],
+      "total_elapsed_sec": 921.652,
+      "delta_vs_muon_test": -0.001905
+    },
+    "G6_asha_only": {
+      "selected": "player_2_v2 (CMuon-NS+)",
+      "search_steps": 6200,
+      "candidate_id": "player_2_v2_r3_g4_g6",
+      "player_id": "player_2",
+      "version_id": "v2",
+      "ok": true,
+      "val_loss_mean": 0.585287,
+      "val_loss_std": 0.003775,
+      "test_loss_mean": 0.615045,
+      "test_loss_std": 0.002836,
+      "test_acc_mean": 0.781331,
+      "test_losses_per_seed": [
+        0.611246,
+        0.615834,
+        0.618056
+      ],
+      "total_elapsed_sec": 909.579,
+      "delta_vs_muon_test": -0.016651
+    },
+    "G8_option_asha_full": {
+      "selected": "player_1_v1 (KF-Muon v1, rescued by VersionTree rollback)",
+      "search_steps": 6200,
+      "candidate_id": "player_1_v1_r3_g8",
+      "player_id": "player_1",
+      "version_id": "v1",
+      "ok": true,
+      "val_loss_mean": 0.59108,
+      "val_loss_std": 0.000935,
+      "test_loss_mean": 0.621831,
+      "test_loss_std": 0.003616,
+      "test_acc_mean": 0.779948,
+      "test_losses_per_seed": [
+        0.616925,
+        0.625534,
+        0.623035
+      ],
+      "total_elapsed_sec": 682.116,
+      "delta_vs_muon_test": -0.009865
+    }
+  },
+  "h1_version_tree_stats": {
+    "n_revisions": 5,
+    "n_rollbacks": 3,
+    "rollback_rate": 0.6,
+    "raw_v2_improvement_rate": 0.4,
+    "monotonic_non_degradation_rate_with_vt": 1.0,
+    "kf_muon_rollback_gain_test_loss": 0.00796
+  },
+  "market_calibration": {
+    "r2_ex_ante_brier_score": 0.18114,
+    "abandonment_events_count": 1,
+    "critic_capitals_after_run1": {
+      "critic_00": 188.57,
+      "critic_01": 176.74,
+      "critic_02": 135.64,
+      "critic_03": 103.92,
+      "critic_04": 96.66
+    }
+  }
+}

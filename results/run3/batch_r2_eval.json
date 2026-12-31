@@ -1,0 +1,150 @@
+{
+  "batch_id": "run3_r2_eval",
+  "stage": "run3_round2_v2_r1_rollback_and_r2_800",
+  "output_path": "results/run3/eval_r2.json",
+  "candidates": [
+    {
+      "candidate_id": "run3_player_0_v2_r1",
+      "player_id": "player_0",
+      "version_id": "v2",
+      "code_file": "results/run3/code/player_0_v2.py",
+      "steps": 200,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 35.0,
+      "hard_timeout_sec": 90
+    },
+    {
+      "candidate_id": "run3_player_1_v2_r1",
+      "player_id": "player_1",
+      "version_id": "v2",
+      "code_file": "results/run3/code/player_1_v2.py",
+      "steps": 200,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 35.0,
+      "hard_timeout_sec": 90
+    },
+    {
+      "candidate_id": "run3_player_2_v2_r1",
+      "player_id": "player_2",
+      "version_id": "v2",
+      "code_file": "results/run3/code/player_2_v2.py",
+      "steps": 200,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 35.0,
+      "hard_timeout_sec": 90
+    },
+    {
+      "candidate_id": "run3_player_3_v2_r1",
+      "player_id": "player_3",
+      "version_id": "v2",
+      "code_file": "results/run3/code/player_3_v2.py",
+      "steps": 200,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 35.0,
+      "hard_timeout_sec": 90
+    },
+    {
+      "candidate_id": "run3_player_4_v2_r1",
+      "player_id": "player_4",
+      "version_id": "v2",
+      "code_file": "results/run3/code/player_4_v2.py",
+      "steps": 200,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 35.0,
+      "hard_timeout_sec": 90
+    },
+    {
+      "candidate_id": "run3_player_0_v2_r2",
+      "player_id": "player_0",
+      "version_id": "v2",
+      "code_file": "results/run3/code/player_0_v2.py",
+      "steps": 800,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 100.0,
+      "hard_timeout_sec": 180
+    },
+    {
+      "candidate_id": "run3_player_1_v2_r2",
+      "player_id": "player_1",
+      "version_id": "v2",
+      "code_file": "results/run3/code/player_1_v2.py",
+      "steps": 800,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 100.0,
+      "hard_timeout_sec": 180
+    },
+    {
+      "candidate_id": "run3_player_2_v2_r2",
+      "player_id": "player_2",
+      "version_id": "v2",
+      "code_file": "results/run3/code/player_2_v2.py",
+      "steps": 800,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 100.0,
+      "hard_timeout_sec": 180
+    },
+    {
+      "candidate_id": "run3_player_3_v2_r2",
+      "player_id": "player_3",
+      "version_id": "v2",
+      "code_file": "results/run3/code/player_3_v2.py",
+      "steps": 800,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 100.0,
+      "hard_timeout_sec": 180
+    },
+    {
+      "candidate_id": "run3_player_4_v2_r2",
+      "player_id": "player_4",
+      "version_id": "v2",
+      "code_file": "results/run3/code/player_4_v2.py",
+      "steps": 800,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 100.0,
+      "hard_timeout_sec": 180
+    },
+    {
+      "candidate_id": "run3_player_1_v1_r2",
+      "player_id": "player_1",
+      "version_id": "v1",
+      "code_file": "results/run3/code/player_1_v1.py",
+      "steps": 800,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 100.0,
+      "hard_timeout_sec": 180
+    },
+    {
+      "candidate_id": "run3_player_3_v1_r2",
+      "player_id": "player_3",
+      "version_id": "v1",
+      "code_file": "results/run3/code/player_3_v1.py",
+      "steps": 800,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 100.0,
+      "hard_timeout_sec": 180
+    },
+    {
+      "candidate_id": "run3_player_0_v1_r2",
+      "player_id": "player_0",
+      "version_id": "v1",
+      "code_file": "results/run3/code/player_0_v1.py",
+      "steps": 800,
+      "seeds": [42],
+      "eval_held_out": false,
+      "max_wall_seconds": 100.0,
+      "hard_timeout_sec": 180
+    }
+  ]
+}

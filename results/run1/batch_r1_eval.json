@@ -1,0 +1,62 @@
+{
+  "batch_id": "run1_r1_eval",
+  "stage": "run1_r1",
+  "output_path": "results/run1/eval_r1.json",
+  "candidates": [
+    {
+      "candidate_id": "player_0_v1",
+      "player_id": "player_0",
+      "version_id": "v1",
+      "code_file": "results/run1/code/player_0_v1.py",
+      "steps": 200,
+      "seeds": [42],
+      "max_wall_seconds": 35.0,
+      "hard_timeout_sec": 90,
+      "eval_held_out": false
+    },
+    {
+      "candidate_id": "player_1_v1",
+      "player_id": "player_1",
+      "version_id": "v1",
+      "code_file": "results/run1/code/player_1_v1.py",
+      "steps": 200,
+      "seeds": [42],
+      "max_wall_seconds": 35.0,
+      "hard_timeout_sec": 90,
+      "eval_held_out": false
+    },
+    {
+      "candidate_id": "player_2_v1",
+      "player_id": "player_2",
+      "version_id": "v1",
+      "code_file": "results/run1/code/player_2_v1.py",
+      "steps": 200,
+      "seeds": [42],
+      "max_wall_seconds": 35.0,
+      "hard_timeout_sec": 90,
+      "eval_held_out": false
+    },
+    {
+      "candidate_id": "player_3_v1",
+      "player_id": "player_3",
+      "version_id": "v1",
+      "code_file": "results/run1/code/player_3_v1.py",
+      "steps": 200,
+      "seeds": [42],
+      "max_wall_seconds": 35.0,
+      "hard_timeout_sec": 90,
+      "eval_held_out": false
+    },
+    {
+      "candidate_id": "player_4_v1",
+      "player_id": "player_4",
+      "version_id": "v1",
+      "code_file": "results/run1/code/player_4_v1.py",
+      "steps": 200,
+      "seeds": [42],
+      "max_wall_seconds": 35.0,
+      "hard_timeout_sec": 90,
+      "eval_held_out": false
+    }
+  ]
+}

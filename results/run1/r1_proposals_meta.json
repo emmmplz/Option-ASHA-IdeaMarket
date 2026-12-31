@@ -1,0 +1,38 @@
+{
+  "run_id": "run1",
+  "round": 1,
+  "blind_map": {
+    "Idea_A": "player_2",
+    "Idea_B": "player_0",
+    "Idea_C": "player_4",
+    "Idea_D": "player_1",
+    "Idea_E": "player_3"
+  },
+  "proposals": {
+    "player_0": {
+      "blind_id": "Idea_B",
+      "title": "EQ-Muon (Factored-Equilibrated Polar-5 Muon)",
+      "code_file": "results/run1/code/player_0_v1.py"
+    },
+    "player_1": {
+      "blind_id": "Idea_D",
+      "title": "KF-Muon (Kronecker-Factored Spectral-Curvature Optimizer)",
+      "code_file": "results/run1/code/player_1_v1.py"
+    },
+    "player_2": {
+      "blind_id": "Idea_A",
+      "title": "CMuon-MT (Cautious Multi-Timescale Orthogonalized Momentum)",
+      "code_file": "results/run1/code/player_2_v1.py"
+    },
+    "player_3": {
+      "blind_id": "Idea_E",
+      "title": "PolarTrust",
+      "code_file": "results/run1/code/player_3_v1.py"
+    },
+    "player_4": {
+      "blind_id": "Idea_C",
+      "title": "PrismMD (Polarized RMS-Preconditioned Sign Mirror Descent)",
+      "code_file": "results/run1/code/player_4_v1.py"
+    }
+  }
+}

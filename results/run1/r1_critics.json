@@ -1,0 +1,76 @@
+{
+  "run_id": "run1",
+  "round": 1,
+  "critics": [
+    {
+      "critic_id": "critic_00",
+      "role": "novelty",
+      "scores": {"Idea_A": 6, "Idea_B": 8, "Idea_C": 7, "Idea_D": 9, "Idea_E": 5},
+      "subjective_probs": {"Idea_A": 0.25, "Idea_B": 0.55, "Idea_C": 0.28, "Idea_D": 0.60, "Idea_E": 0.17},
+      "vanilla_bets": {"Idea_A": 0, "Idea_B": 9, "Idea_C": 4, "Idea_D": 12, "Idea_E": 0},
+      "critiques": {
+        "Idea_A": "Stacking dual-timescale EMAs with cautious gating and a slow-EMA cosine trust factor is mostly a heuristic blend of existing techniques; consider coupling the slow/fast timescales directly inside the orthogonalization or spectral update rather than via post-hoc scalar/elementwise gates.",
+        "Idea_B": "Pairing damped rank-1 row/col equilibration with a non-stationary 5-step polar quintic schedule is a principled, zero-overhead way to tackle ill-conditioning, though analyzing whether pre-equilibration distorts the true steepest-descent metric before polar compression would sharpen the novelty.",
+        "Idea_C": "The Frobenius-norm-matched hybrid between a polar factor and a smooth tanh sign mirror-descent direction introduces a genuinely interesting spectral/elementwise geometry interpolation; verify whether a fixed 0.75/0.25 ratio blurs the polar benefit and test an adaptive schedule tied to gradient kurtosis or effective rank.",
+        "Idea_D": "Formulating spectral steepest descent via a double-sided polar retraction under a bounded AdaFactor-style diagonal-Kronecker metric is the strongest genuine algorithmic advance here; just watch the sensitivity of the outer P_r^{-a}/P_c^{-a} rescaling and verify that 5 Newton-Schulz iterations remain well-conditioned after metric whitening.",
+        "Idea_E": "Combining scalar SNR trust-region gating, a relative-norm step cap, and cautious decoupled weight decay mostly packages known stabilization heuristics around standard Muon; to increase novelty, replace the global scalar SNR gate with a spectrally or structurally aware adaptive scaling rule."
+      }
+    },
+    {
+      "critic_id": "critic_01",
+      "role": "novelty",
+      "scores": {"Idea_A": 4, "Idea_B": 7, "Idea_C": 5, "Idea_D": 8, "Idea_E": 3},
+      "subjective_probs": {"Idea_A": 0.18, "Idea_B": 0.55, "Idea_C": 0.25, "Idea_D": 0.62, "Idea_E": 0.12},
+      "vanilla_bets": {"Idea_A": 0, "Idea_B": 10, "Idea_C": 3, "Idea_D": 12, "Idea_E": 0},
+      "critiques": {
+        "Idea_A": "Stacks well-known heuristics (AdEMAMix, Muon, cautious gating, and cosine trust scaling) without a unified optimization principle; replace the ad-hoc dual gating with a single principled variance-reduction or adaptive damping rule.",
+        "Idea_B": "The non-stationary 5-step polar quintic schedule directly targets ill-conditioned singular value compression at zero extra matmul cost, though pairing it with ad-hoc rank-1 RMS equilibration could be improved by deriving the equilibration jointly with the polynomial spectrum bounds.",
+        "Idea_C": "Hardcoding a 0.75/0.25 blend of spectral polar factor and smoothed sign descent after Padam preconditioning is an incremental heuristic; consider deriving an explicit dual-norm objective between spectral and infinity norms to adapt the mixing ratio automatically.",
+        "Idea_D": "Formulating spectral steepest descent directly in a diagonal-Kronecker metric via the pullback retraction P_r^{-a} NS_5(P_r^{-a} U P_c^{-a}) P_c^{-a} is genuinely principled and structurally novel, though post-hoc Frobenius norm matching may distort exact metric duality and deserves an ablation against dual-norm scaling.",
+        "Idea_E": "Combines off-the-shelf wrappers (scalar SNR gate, LAMB-style relative-norm cap, and cautious decoupled weight decay) around vanilla Muon with minimal structural novelty; focus on modifying the core geometry of the orthogonalized update rather than layering external safeguards."
+      }
+    },
+    {
+      "critic_id": "critic_02",
+      "role": "theoretical_soundness",
+      "scores": {"Idea_A": 7, "Idea_B": 8, "Idea_C": 5, "Idea_D": 9, "Idea_E": 6},
+      "subjective_probs": {"Idea_A": 0.30, "Idea_B": 0.52, "Idea_C": 0.14, "Idea_D": 0.58, "Idea_E": 0.22},
+      "vanilla_bets": {"Idea_A": 3, "Idea_B": 9, "Idea_C": 0, "Idea_D": 11, "Idea_E": 2},
+      "critiques": {
+        "Idea_A": "Soft cautious gating preserves descent sign with respect to the gradient, but energy-preserving rescaling can amplify surviving subspaces and break Muon's spectral-norm bound; replace it with a capped norm multiplier and gate the trust factor against a lightly smoothed gradient to avoid variance collapse.",
+        "Idea_B": "The non-stationary 5-step Polar quintic schedule directly cures ill-conditioning by mapping [0.01,1] singular values into [0.978,1.032], though one-sided preconditioning before orthogonalization lacks the dual metric pullback and should add outer damped inverse-root scaling to guarantee descent for general momentum directions.",
+        "Idea_C": "Entrywise Padam RMS preconditioning before Newton-Schulz breaks rotational invariance and forfeits the descent guarantee, while mixing in tanh(1.5*m_hat/rms) reintroduces spectral anisotropy; move diagonal scaling outside the polar retraction or justify the hybrid with a joint spectral-norm bound.",
+        "Idea_D": "The double-sided pullback P_r^{-a} NS_5(P_r^{-a} U P_c^{-a}) P_c^{-a} is the exact steepest-descent step under a bounded diagonal-Kronecker spectral norm and strictly preserves descent geometry; pairing it with a non-stationary 5-step Polar quintic schedule would further tighten small-singular-value convergence.",
+        "Idea_E": "Scalar SNR gating and cautious decoupled weight decay preserve Muon's exact spectral-norm descent geometry safely, but a global scalar gate cannot resolve per-singular-value ill-conditioning; verify whether v_hat is properly normalized relative to ||m_hat||_F so the [0.6,1.2] clamp actually engages and consider adding spectral preconditioning."
+      }
+    },
+    {
+      "critic_id": "critic_03",
+      "role": "theoretical_soundness",
+      "scores": {"Idea_A": 6, "Idea_B": 8, "Idea_C": 7, "Idea_D": 8, "Idea_E": 6},
+      "subjective_probs": {"Idea_A": 0.24, "Idea_B": 0.62, "Idea_C": 0.38, "Idea_D": 0.52, "Idea_E": 0.20},
+      "vanilla_bets": {"Idea_A": 1, "Idea_B": 10, "Idea_C": 5, "Idea_D": 8, "Idea_E": 1},
+      "critiques": {
+        "Idea_A": "Post-orthogonalization elementwise gating with a 0.25x floor and energy-preserving rescaling breaks polar-factor spectral structure without addressing the underlying ill-conditioned singular spectrum; apply gating before NS or switch to a sharper quintic polynomial.",
+        "Idea_B": "Combining damped row/col equilibration with a non-stationary 5-step polar quintic directly targets ill-conditioned spectra, though early-step large coefficients risk bf16 overshoot if input spectral norms exceed 1.0; add a 2-3% Frobenius normalization safety margin (e.g., divide by 1.03*||X||_F).",
+        "Idea_C": "The 0.75/0.25 convex hybrid between the polar factor and smooth sign mirror-descent preserves descent in the preconditioned metric, yet fixed 5-step NS still under-inverts small singular values in [0.01,1]; pair it with a tighter polar quintic schedule and verify inner-product alignment after norm matching.",
+        "Idea_D": "Double-sided polar retraction yields the exact steepest-descent update for the bounded diagonal-Kronecker spectral norm, but multiplying by P^{-a} before and after NS_5 can inflate the inner condition number and induce bf16 rounding drift near the [0.05,20] clamp bounds; run the sandwich scaling in fp32 or tighten clamps to [0.1,10].",
+        "Idea_E": "The relative-norm step cap (<=0.25) and cautious decoupled weight decay improve training safety without altering descent direction, but omitting spectral preconditioning and keeping fixed 5-step NS leaves ill-conditioned spectra unsolved; verify bf16 stability of the Frobenius SNR denominator and add pre-NS row/col equilibration."
+      }
+    },
+    {
+      "critic_id": "critic_04",
+      "role": "empirical_feasibility",
+      "scores": {"Idea_A": 5, "Idea_B": 9, "Idea_C": 7, "Idea_D": 6, "Idea_E": 7},
+      "subjective_probs": {"Idea_A": 0.15, "Idea_B": 0.58, "Idea_C": 0.42, "Idea_D": 0.22, "Idea_E": 0.28},
+      "vanilla_bets": {"Idea_A": 1, "Idea_B": 11, "Idea_C": 7, "Idea_D": 2, "Idea_E": 4},
+      "critiques": {
+        "Idea_A": "Low overhead and safe under the 1.5x XPU cap, but stacking dual-timescale EMAs, cautious masking, and cosine trust gating risks over-damping updates on an ill-conditioned 3200-step run; simplify by dropping either the cosine trust factor or the extra slow-EMA state.",
+        "Idea_B": "Highest feasibility and best upside because the non-stationary 5-step Polar quintic adds zero matmul cost while directly compressing ill-conditioned singular values [0.01,1] into [0.978,1.032]; just verify eq_gamma=0.35 does not conflict with the spectral scaling before the first quintic step.",
+        "Idea_C": "Strong empirical candidate combining Padam-style RMS preconditioning with a smooth sign hedge within budget on a 2-layer Transformer, though mixing a tanh direction and Frobenius rescaling can dilute spectral orthogonality; consider lowering the sign blend weight from 0.25 to 0.10-0.15 if late-stage loss oscillates.",
+        "Idea_D": "Theoretically sound double-sided diagonal-Kronecker retraction that remains cheap as row/col broadcasts, but the wide [0.05, 20] clamp risks amplifying gradient noise in low-norm rows/columns after NS_5; tighten the clamp range (e.g., [0.2, 5.0]) for better out-of-the-box stability at 3200 steps.",
+        "Idea_E": "Very clean, low-overhead, and robust with bias correction and cautious weight decay, but its scalar SNR gate and step cap act mainly as conservative safety rails without directly fixing spectral ill-conditioning; pair it with preconditioning or non-stationary NS_5 coefficients to unlock larger gains over Muon."
+      }
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "run_id": "run3",
+  "round": 2,
+  "muon_r2_baseline": 0.714781,
+  "version_tree_report": {
+    "player_0": {
+      "v1_r1_loss": 0.787992,
+      "v2_r1_loss": 0.790791,
+      "r1_delta": 0.002799,
+      "accepted_v2": true,
+      "rolled_back_to_v1": false,
+      "active_version": "v2",
+      "reason": "accepted",
+      "v2_r2_loss": 0.726506,
+      "effective_r2_loss_with_rollback": 0.726506
+    },
+    "player_1": {
+      "v1_r1_loss": 0.769856,
+      "v2_r1_loss": 0.769268,
+      "r1_delta": -0.000588,
+      "accepted_v2": true,
+      "rolled_back_to_v1": false,
+      "active_version": "v2",
+      "reason": "accepted",
+      "v2_r2_loss": 0.724804,
+      "effective_r2_loss_with_rollback": 0.724804
+    },
+    "player_2": {
+      "v1_r1_loss": 0.816558,
+      "v2_r1_loss": 0.791617,
+      "r1_delta": -0.024941,
+      "accepted_v2": true,
+      "rolled_back_to_v1": false,
+      "active_version": "v2",
+      "reason": "accepted",
+      "v2_r2_loss": 0.725101,
+      "effective_r2_loss_with_rollback": 0.725101
+    },
+    "player_3": {
+      "v1_r1_loss": 0.787791,
+      "v2_r1_loss": 0.819008,
+      "r1_delta": 0.031217,
+      "accepted_v2": false,
+      "rolled_back_to_v1": true,
+      "active_version": "v1",
+      "reason": "rollback_degraded (0.81901 > 0.78779 + 0.005)",
+      "v2_r2_loss": 0.767025,
+      "effective_r2_loss_with_rollback": 0.724613
+    },
+    "player_4": {
+      "v1_r1_loss": 0.826944,
+      "v2_r1_loss": 0.775365,
+      "r1_delta": -0.051579,
+      "accepted_v2": true,
+      "rolled_back_to_v1": false,
+      "active_version": "v2",
+      "reason": "accepted",
+      "v2_r2_loss": 0.70337,
+      "effective_r2_loss_with_rollback": 0.70337
+    }
+  },
+  "needs_extra_v1_r2_eval": [],
+  "avg_r2_beat_muon_probs": {
+    "player_0": 0.334,
+    "player_1": 0.696,
+    "player_2": 0.194,
+    "player_3": 0.52,
+    "player_4": 0.156
+  },
+  "r2_ex_ante_brier_score": 0.3255,
+  "g5_r2_vanilla_prices": {
+    "player_0": 0.17674,
+    "player_1": 0.33762,
+    "player_2": 0.12385,
+    "player_3": 0.25157,
+    "player_4": 0.11022
+  },
+  "g8_r2_option_prices": {
+    "player_0": 0.14927,
+    "player_1": 0.44441,
+    "player_2": 0.03252,
+    "player_3": 0.34128,
+    "player_4": 0.03252
+  },
+  "g8_abandonment_events": [
+    {
+      "critic_id": "critic_00",
+      "player_id": "player_2",
+      "shares_sold": 14.7313,
+      "proceeds": 3.0798
+    },
+    {
+      "critic_id": "critic_00",
+      "player_id": "player_4",
+      "shares_sold": 46.9911,
+      "proceeds": 9.6832
+    },
+    {
+      "critic_id": "critic_00",
+      "player_id": "player_0",
+      "shares_sold": 9.5419,
+      "proceeds": 2.2194
+    },
+    {
+      "critic_id": "critic_01",
+      "player_id": "player_2",
+      "shares_sold": 18.3607,
+      "proceeds": 3.7944
+    },
+    {
+      "critic_id": "critic_01",
+      "player_id": "player_4",
+      "shares_sold": 39.757,
+      "proceeds": 6.0867
+    },
+    {
+      "critic_id": "critic_01",
+      "player_id": "player_0",
+      "shares_sold": 28.6012,
+      "proceeds": 6.3525
+    },
+    {
+      "critic_id": "critic_02",
+      "player_id": "player_4",
+      "shares_sold": 37.1989,
+      "proceeds": 4.3482
+    },
+    {
+      "critic_id": "critic_03",
+      "player_id": "player_2",
+      "shares_sold": 88.3089,
+      "proceeds": 14.2844
+    },
+    {
+      "critic_id": "critic_03",
+      "player_id": "player_4",
+      "shares_sold": 36.3566,
+      "proceeds": 3.5293
+    },
+    {
+      "critic_id": "critic_04",
+      "player_id": "player_2",
+      "shares_sold": 58.1276,
+      "proceeds": 5.07
+    },
+    {
+      "critic_id": "critic_04",
+      "player_id": "player_4",
+      "shares_sold": 26.7345,
+      "proceeds": 2.0427
+    },
+    {
+      "critic_id": "critic_04",
+      "player_id": "player_0",
+      "shares_sold": 50.1591,
+      "proceeds": 11.0598
+    }
+  ],
+  "g9_r2_option_prices": {
+    "player_0": 0.13969,
+    "player_1": 0.44622,
+    "player_2": 0.03616,
+    "player_3": 0.34176,
+    "player_4": 0.03616
+  },
+  "g9_abandonment_events": [
+    {
+      "critic_id": "critic_00",
+      "player_id": "player_2",
+      "shares_sold": 82.8271,
+      "proceeds": 14.2804
+    },
+    {
+      "critic_id": "critic_00",
+      "player_id": "player_4",
+      "shares_sold": 254.9632,
+      "proceeds": 52.5187
+    },
+    {
+      "critic_id": "critic_00",
+      "player_id": "player_0",
+      "shares_sold": 68.7022,
+      "proceeds": 15.3102
+    },
+    {
+      "critic_id": "critic_01",
+      "player_id": "player_2",
+      "shares_sold": 112.3257,
+      "proceeds": 18.7115
+    },
+    {
+      "critic_id": "critic_01",
+      "player_id": "player_4",
+      "shares_sold": 187.6413,
+      "proceeds": 25.581
+    },
+    {
+      "critic_id": "critic_01",
+      "player_id": "player_0",
+      "shares_sold": 168.3922,
+      "proceeds": 32.964
+    },
+    {
+      "critic_id": "critic_02",
+      "player_id": "player_2",
+      "shares_sold": 5.5888,
+      "proceeds": 0.9516
+    },
+    {
+      "critic_id": "critic_02",
+      "player_id": "player_4",
+      "shares_sold": 126.271,
+      "proceeds": 12.8957
+    },
+    {
+      "critic_id": "critic_03",
+      "player_id": "player_2",
+      "shares_sold": 221.244,
+      "proceeds": 30.3341
+    },
+    {
+      "critic_id": "critic_03",
+      "player_id": "player_4",
+      "shares_sold": 70.4897,
+      "proceeds": 6.1162
+    },
+    {
+      "critic_id": "critic_04",
+      "player_id": "player_2",
+      "shares_sold": 155.7536,
+      "proceeds": 13.6888
+    },
+    {
+      "critic_id": "critic_04",
+      "player_id": "player_4",
+      "shares_sold": 50.0005,
+      "proceeds": 3.8706
+    },
+    {
+      "critic_id": "critic_04",
+      "player_id": "player_0",
+      "shares_sold": 104.478,
+      "proceeds": 18.0935
+    }
+  ],
+  "g6_r1_promoted_pool": [
+    "player_1",
+    "player_3"
+  ],
+  "g6_r2_scores": {
+    "player_1": 0.0,
+    "player_3": 1.0
+  },
+  "g6_promoted_to_r3": [
+    "player_3"
+  ],
+  "g8_r1_promoted_pool": [
+    "player_0",
+    "player_3"
+  ],
+  "g8_r2_scores": {
+    "player_0": 0.0,
+    "player_3": 1.0
+  },
+  "g8_promoted_to_r3": [
+    "player_3"
+  ],
+  "g9_r1_promoted_pool": [
+    "player_3",
+    "player_0"
+  ],
+  "g9_r2_scores": {
+    "player_3": 1.0,
+    "player_0": 0.0
+  },
+  "g9_promoted_to_r3": [
+    "player_3"
+  ],
+  "g4_best_v2_no_rollback": "player_4",
+  "g5_top_priced_v2_no_rollback": "player_1",
+  "g8_option_unit_payoffs": {
+    "player_0": 0.0,
+    "player_1": 0.0,
+    "player_2": 0.0,
+    "player_3": 1.0,
+    "player_4": 0.0
+  },
+  "g8_critic_capitals_after_r2": {
+    "critic_00": 127.22,
+    "critic_01": 124.33,
+    "critic_02": 87.93,
+    "critic_03": 103.87,
+    "critic_04": 110.1
+  },
+  "g9_option_unit_payoffs": {
+    "player_0": 0.0,
+    "player_1": 0.0,
+    "player_2": 0.0,
+    "player_3": 1.0,
+    "player_4": 0.0
+  },
+  "g9_critic_capitals_after_r2": {
+    "critic_00": 716.71,
+    "critic_01": 604.49,
+    "critic_02": 293.35,
+    "critic_03": 200.65,
+    "critic_04": 214.89
+  }
+}

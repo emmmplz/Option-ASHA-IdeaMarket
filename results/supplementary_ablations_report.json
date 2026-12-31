@@ -1,0 +1,629 @@
+{
+  "A_lambda2_sensitivity": {
+    "0.0": {
+      "episodes": [
+        {
+          "ep": 1,
+          "promo_r2": [
+            "player_1",
+            "player_0"
+          ],
+          "winner": "player_1_v1",
+          "r2_val_losses_in_pool": {
+            "player_1": 0.701718,
+            "player_0": 0.794019
+          },
+          "test_loss_mean": 0.621831
+        },
+        {
+          "ep": 2,
+          "promo_r2": [
+            "player_4",
+            "player_3"
+          ],
+          "winner": "player_4_v1",
+          "r2_val_losses_in_pool": {
+            "player_4": 0.631526,
+            "player_3": 0.71627
+          },
+          "test_loss_mean": 0.630077
+        },
+        {
+          "ep": 3,
+          "promo_r2": [
+            "player_3",
+            "player_0"
+          ],
+          "winner": "player_3_v1",
+          "r2_val_losses_in_pool": {
+            "player_3": 0.724613,
+            "player_0": 0.726506
+          },
+          "test_loss_mean": 0.6242
+        }
+      ],
+      "mean_test_loss": 0.625369,
+      "sd_test_loss": 0.004943,
+      "p_vs_muon": 0.003906
+    },
+    "0.2": {
+      "episodes": [
+        {
+          "ep": 1,
+          "promo_r2": [
+            "player_1",
+            "player_0"
+          ],
+          "winner": "player_1_v1",
+          "r2_val_losses_in_pool": {
+            "player_1": 0.701718,
+            "player_0": 0.794019
+          },
+          "test_loss_mean": 0.621831
+        },
+        {
+          "ep": 2,
+          "promo_r2": [
+            "player_4",
+            "player_3"
+          ],
+          "winner": "player_4_v1",
+          "r2_val_losses_in_pool": {
+            "player_4": 0.631526,
+            "player_3": 0.71627
+          },
+          "test_loss_mean": 0.630077
+        },
+        {
+          "ep": 3,
+          "promo_r2": [
+            "player_3",
+            "player_0"
+          ],
+          "winner": "player_3_v1",
+          "r2_val_losses_in_pool": {
+            "player_3": 0.724613,
+            "player_0": 0.726506
+          },
+          "test_loss_mean": 0.6242
+        }
+      ],
+      "mean_test_loss": 0.625369,
+      "sd_test_loss": 0.004943,
+      "p_vs_muon": 0.003906
+    },
+    "0.5": {
+      "episodes": [
+        {
+          "ep": 1,
+          "promo_r2": [
+            "player_1",
+            "player_0"
+          ],
+          "winner": "player_1_v1",
+          "r2_val_losses_in_pool": {
+            "player_1": 0.701718,
+            "player_0": 0.794019
+          },
+          "test_loss_mean": 0.621831
+        },
+        {
+          "ep": 2,
+          "promo_r2": [
+            "player_4",
+            "player_3"
+          ],
+          "winner": "player_4_v1",
+          "r2_val_losses_in_pool": {
+            "player_4": 0.631526,
+            "player_3": 0.71627
+          },
+          "test_loss_mean": 0.630077
+        },
+        {
+          "ep": 3,
+          "promo_r2": [
+            "player_3",
+            "player_0"
+          ],
+          "winner": "player_3_v1",
+          "r2_val_losses_in_pool": {
+            "player_3": 0.724613,
+            "player_0": 0.726506
+          },
+          "test_loss_mean": 0.6242
+        }
+      ],
+      "mean_test_loss": 0.625369,
+      "sd_test_loss": 0.004943,
+      "p_vs_muon": 0.003906
+    },
+    "1.0": {
+      "episodes": [
+        {
+          "ep": 1,
+          "promo_r2": [
+            "player_1",
+            "player_0"
+          ],
+          "winner": "player_1_v1",
+          "r2_val_losses_in_pool": {
+            "player_1": 0.701718,
+            "player_0": 0.794019
+          },
+          "test_loss_mean": 0.621831
+        },
+        {
+          "ep": 2,
+          "promo_r2": [
+            "player_4",
+            "player_3"
+          ],
+          "winner": "player_4_v1",
+          "r2_val_losses_in_pool": {
+            "player_4": 0.631526,
+            "player_3": 0.71627
+          },
+          "test_loss_mean": 0.630077
+        },
+        {
+          "ep": 3,
+          "promo_r2": [
+            "player_3",
+            "player_0"
+          ],
+          "winner": "player_3_v1",
+          "r2_val_losses_in_pool": {
+            "player_3": 0.724613,
+            "player_0": 0.726506
+          },
+          "test_loss_mean": 0.6242
+        }
+      ],
+      "mean_test_loss": 0.625369,
+      "sd_test_loss": 0.004943,
+      "p_vs_muon": 0.003906
+    }
+  },
+  "B_wildcard_hybrid_policies": {
+    "Wildcard2_ASHA1_plus_Mkt1": {
+      "steps": 6200,
+      "compute_savings_vs_g4_pct": 24.39,
+      "episodes": [
+        {
+          "ep": 1,
+          "asha_picks": [
+            "player_1"
+          ],
+          "mkt_wildcard": [
+            "player_0"
+          ],
+          "pool": [
+            "player_1",
+            "player_0"
+          ],
+          "winner": "player_1_v1",
+          "r2_val_loss": 0.701718,
+          "test_loss_mean": 0.621831
+        },
+        {
+          "ep": 2,
+          "asha_picks": [
+            "player_4"
+          ],
+          "mkt_wildcard": [
+            "player_3"
+          ],
+          "pool": [
+            "player_4",
+            "player_3"
+          ],
+          "winner": "player_4_v1",
+          "r2_val_loss": 0.631526,
+          "test_loss_mean": 0.630077
+        },
+        {
+          "ep": 3,
+          "asha_picks": [
+            "player_1"
+          ],
+          "mkt_wildcard": [
+            "player_4"
+          ],
+          "pool": [
+            "player_1",
+            "player_4"
+          ],
+          "winner": "player_4_v2",
+          "r2_val_loss": 0.70337,
+          "test_loss_mean": 0.618792
+        }
+      ],
+      "all_heldout_evaluated": true,
+      "mean_test_loss": 0.623567,
+      "sd_test_loss": 0.006669,
+      "delta_vs_muon": -0.008129,
+      "p_vs_muon": 0.003906
+    },
+    "Wildcard3_ASHA2_plus_Mkt1": {
+      "steps": 7000,
+      "compute_savings_vs_g4_pct": 14.63,
+      "episodes": [
+        {
+          "ep": 1,
+          "asha_picks": [
+            "player_1",
+            "player_2"
+          ],
+          "mkt_wildcard": [
+            "player_0"
+          ],
+          "pool": [
+            "player_1",
+            "player_2",
+            "player_0"
+          ],
+          "winner": "player_2_v2",
+          "r2_val_loss": 0.690669,
+          "test_loss_mean": 0.615045
+        },
+        {
+          "ep": 2,
+          "asha_picks": [
+            "player_4",
+            "player_2"
+          ],
+          "mkt_wildcard": [
+            "player_3"
+          ],
+          "pool": [
+            "player_4",
+            "player_2",
+            "player_3"
+          ],
+          "winner": "player_4_v1",
+          "r2_val_loss": 0.631526,
+          "test_loss_mean": 0.630077
+        },
+        {
+          "ep": 3,
+          "asha_picks": [
+            "player_1",
+            "player_3"
+          ],
+          "mkt_wildcard": [
+            "player_4"
+          ],
+          "pool": [
+            "player_1",
+            "player_3",
+            "player_4"
+          ],
+          "winner": "player_4_v2",
+          "r2_val_loss": 0.70337,
+          "test_loss_mean": 0.618792
+        }
+      ],
+      "all_heldout_evaluated": true,
+      "mean_test_loss": 0.621305,
+      "sd_test_loss": 0.007933,
+      "delta_vs_muon": -0.010391,
+      "p_vs_muon": 0.003906
+    }
+  },
+  "C_signal_quality_and_critic_attribution": {
+    "rank_correlations_kendall_tau": {
+      "r1_emp_vs_r2": {
+        "per_ep": [
+          0.6,
+          0.3333,
+          -0.2
+        ],
+        "mean": 0.2444
+      },
+      "r1_g5_vs_r2": {
+        "per_ep": [
+          -0.6,
+          1.0,
+          0.0
+        ],
+        "mean": 0.1333
+      },
+      "r1_g8_vs_r2": {
+        "per_ep": [
+          -0.6,
+          0.6667,
+          0.2
+        ],
+        "mean": 0.0889
+      },
+      "r1_g9_vs_r2": {
+        "per_ep": [
+          -0.6,
+          0.6667,
+          0.4
+        ],
+        "mean": 0.1556
+      },
+      "r1_score_vs_r2": {
+        "per_ep": [
+          -0.3162,
+          0.6667,
+          0.3162
+        ],
+        "mean": 0.2222
+      }
+    },
+    "per_critic_brier_vs_g9_capital": [
+      {
+        "critic_id": "critic_00",
+        "role": "novelty",
+        "mean_brier_15preds": 0.20551,
+        "final_g9_capital": 716.71
+      },
+      {
+        "critic_id": "critic_01",
+        "role": "novelty",
+        "mean_brier_15preds": 0.20972,
+        "final_g9_capital": 604.49
+      },
+      {
+        "critic_id": "critic_02",
+        "role": "theoretical_soundness",
+        "mean_brier_15preds": 0.24816,
+        "final_g9_capital": 293.35
+      },
+      {
+        "critic_id": "critic_03",
+        "role": "theoretical_soundness",
+        "mean_brier_15preds": 0.26303,
+        "final_g9_capital": 200.65
+      },
+      {
+        "critic_id": "critic_04",
+        "role": "empirical_feasibility",
+        "mean_brier_15preds": 0.22638,
+        "final_g9_capital": 214.89
+      }
+    ],
+    "tau_better_calibration_vs_g9_capital": 0.8
+  },
+  "D_version_tree_delta_sensitivity": {
+    "0.000": {
+      "delta": 0.0,
+      "rollback_count": 7,
+      "rollback_rate_pct": 46.67,
+      "g8_g9_winners_rescued_of_3": 3,
+      "episodes": [
+        {
+          "ep": 1,
+          "rolled_back_players": [
+            "player_0",
+            "player_1",
+            "player_3"
+          ]
+        },
+        {
+          "ep": 2,
+          "rolled_back_players": [
+            "player_2",
+            "player_4"
+          ]
+        },
+        {
+          "ep": 3,
+          "rolled_back_players": [
+            "player_0",
+            "player_3"
+          ]
+        }
+      ]
+    },
+    "0.002": {
+      "delta": 0.002,
+      "rollback_count": 7,
+      "rollback_rate_pct": 46.67,
+      "g8_g9_winners_rescued_of_3": 3,
+      "episodes": [
+        {
+          "ep": 1,
+          "rolled_back_players": [
+            "player_0",
+            "player_1",
+            "player_3"
+          ]
+        },
+        {
+          "ep": 2,
+          "rolled_back_players": [
+            "player_2",
+            "player_4"
+          ]
+        },
+        {
+          "ep": 3,
+          "rolled_back_players": [
+            "player_0",
+            "player_3"
+          ]
+        }
+      ]
+    },
+    "0.005": {
+      "delta": 0.005,
+      "rollback_count": 6,
+      "rollback_rate_pct": 40.0,
+      "g8_g9_winners_rescued_of_3": 3,
+      "episodes": [
+        {
+          "ep": 1,
+          "rolled_back_players": [
+            "player_0",
+            "player_1",
+            "player_3"
+          ]
+        },
+        {
+          "ep": 2,
+          "rolled_back_players": [
+            "player_2",
+            "player_4"
+          ]
+        },
+        {
+          "ep": 3,
+          "rolled_back_players": [
+            "player_3"
+          ]
+        }
+      ]
+    },
+    "0.010": {
+      "delta": 0.01,
+      "rollback_count": 5,
+      "rollback_rate_pct": 33.33,
+      "g8_g9_winners_rescued_of_3": 3,
+      "episodes": [
+        {
+          "ep": 1,
+          "rolled_back_players": [
+            "player_0",
+            "player_1",
+            "player_3"
+          ]
+        },
+        {
+          "ep": 2,
+          "rolled_back_players": [
+            "player_4"
+          ]
+        },
+        {
+          "ep": 3,
+          "rolled_back_players": [
+            "player_3"
+          ]
+        }
+      ]
+    },
+    "0.020": {
+      "delta": 0.02,
+      "rollback_count": 3,
+      "rollback_rate_pct": 20.0,
+      "g8_g9_winners_rescued_of_3": 3,
+      "episodes": [
+        {
+          "ep": 1,
+          "rolled_back_players": [
+            "player_1"
+          ]
+        },
+        {
+          "ep": 2,
+          "rolled_back_players": [
+            "player_4"
+          ]
+        },
+        {
+          "ep": 3,
+          "rolled_back_players": [
+            "player_3"
+          ]
+        }
+      ]
+    },
+    "0.050": {
+      "delta": 0.05,
+      "rollback_count": 2,
+      "rollback_rate_pct": 13.33,
+      "g8_g9_winners_rescued_of_3": 2,
+      "episodes": [
+        {
+          "ep": 1,
+          "rolled_back_players": [
+            "player_1"
+          ]
+        },
+        {
+          "ep": 2,
+          "rolled_back_players": [
+            "player_4"
+          ]
+        },
+        {
+          "ep": 3,
+          "rolled_back_players": []
+        }
+      ]
+    }
+  },
+  "E_wallclock_verification": {
+    "muon_3200_mean_sec": 225.26,
+    "cap_1_5x_muon_sec": 337.9,
+    "finalists": [
+      {
+        "ep": 1,
+        "candidate": "player_1_v1",
+        "mean_sec": 227.37,
+        "ratio_vs_muon": 1.009,
+        "within_1_5x_cap": true
+      },
+      {
+        "ep": 1,
+        "candidate": "player_1_v2",
+        "mean_sec": 307.22,
+        "ratio_vs_muon": 1.364,
+        "within_1_5x_cap": true
+      },
+      {
+        "ep": 1,
+        "candidate": "player_2_v2",
+        "mean_sec": 303.19,
+        "ratio_vs_muon": 1.346,
+        "within_1_5x_cap": true
+      },
+      {
+        "ep": 2,
+        "candidate": "player_3_v2",
+        "mean_sec": 265.74,
+        "ratio_vs_muon": 1.18,
+        "within_1_5x_cap": true
+      },
+      {
+        "ep": 2,
+        "candidate": "player_4_v1",
+        "mean_sec": 251.94,
+        "ratio_vs_muon": 1.118,
+        "within_1_5x_cap": true
+      },
+      {
+        "ep": 2,
+        "candidate": "player_4_v2",
+        "mean_sec": 259.32,
+        "ratio_vs_muon": 1.151,
+        "within_1_5x_cap": true
+      },
+      {
+        "ep": 3,
+        "candidate": "player_1_v2",
+        "mean_sec": 199.92,
+        "ratio_vs_muon": 0.888,
+        "within_1_5x_cap": true
+      },
+      {
+        "ep": 3,
+        "candidate": "player_3_v1",
+        "mean_sec": 239.77,
+        "ratio_vs_muon": 1.064,
+        "within_1_5x_cap": true
+      },
+      {
+        "ep": 3,
+        "candidate": "player_4_v2",
+        "mean_sec": 227.44,
+        "ratio_vs_muon": 1.01,
+        "within_1_5x_cap": true
+      }
+    ]
+  }
+}

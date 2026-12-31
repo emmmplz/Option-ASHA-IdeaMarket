@@ -1,0 +1,213 @@
+{
+  "run_id": "run3",
+  "round": 1,
+  "r1_val_losses": {
+    "player_0": 0.787992,
+    "player_1": 0.769856,
+    "player_2": 0.816558,
+    "player_3": 0.787791,
+    "player_4": 0.826944
+  },
+  "r1_smoke_gate_ok": {
+    "player_0": true,
+    "player_1": true,
+    "player_2": true,
+    "player_3": true,
+    "player_4": true
+  },
+  "failed_smoke_gate": [],
+  "avg_critic_scores": {
+    "player_0": 6.4,
+    "player_1": 5.6,
+    "player_2": 6.2,
+    "player_3": 7.8,
+    "player_4": 7.8
+  },
+  "g5_vanilla_prices": {
+    "player_0": 0.22747,
+    "player_1": 0.11336,
+    "player_2": 0.18281,
+    "player_3": 0.25893,
+    "player_4": 0.21743
+  },
+  "g8_option_prices": {
+    "player_0": 0.21229,
+    "player_1": 0.11672,
+    "player_2": 0.22142,
+    "player_3": 0.21089,
+    "player_4": 0.23868
+  },
+  "g8_liquidity_b": 100.0,
+  "g9_initial_capitals": {
+    "critic_00": 580.15,
+    "critic_01": 500.87,
+    "critic_02": 344.48,
+    "critic_03": 201.87,
+    "critic_04": 206.23
+  },
+  "g9_option_prices": {
+    "player_0": 0.19949,
+    "player_1": 0.12323,
+    "player_2": 0.18891,
+    "player_3": 0.23224,
+    "player_4": 0.25613
+  },
+  "g9_liquidity_b": 366.72,
+  "g6_asha_only_scores": {
+    "player_0": 0.6823,
+    "player_1": 1.0,
+    "player_2": 0.1819,
+    "player_3": 0.6858,
+    "player_4": 0.0
+  },
+  "g6_promoted_to_r2": [
+    "player_1",
+    "player_3"
+  ],
+  "g8_option_asha_scores": {
+    "player_0": 0.733,
+    "player_1": 0.5,
+    "player_2": 0.5202,
+    "player_3": 0.729,
+    "player_4": 0.5
+  },
+  "g8_promoted_to_r2": [
+    "player_0",
+    "player_3"
+  ],
+  "g9_option_asha_scores": {
+    "player_0": 0.6281,
+    "player_1": 0.5,
+    "player_2": 0.3381,
+    "player_3": 0.753,
+    "player_4": 0.5
+  },
+  "g9_promoted_to_r2": [
+    "player_3",
+    "player_0"
+  ],
+  "critiques_by_player": {
+    "player_0": [
+      "[novelty] Pairing a 3+2 lifting/polish non-stationary quintic schedule with a per-matrix momentum-gradient cosine trust-region gate is a sensible, equivariant refinement, though its novelty over standard Muon with Polar Express is incremental. Adding a more principled curvature or timescale signal would better differentiate it from existing trust-gated variants.",
+      "[novelty] Minimal structural novelty: a 3-lift/2-polish non-stationary quintic paired with a clamped scalar momentum-gradient cosine gate is essentially baseline Muon with two standard tweaks. Fast in bf16, but lacks a distinct mechanism to solve severe cross-layer ill-conditioning.",
+      "[theoretical_soundness] The hybrid 3x-lift + 2x-polish quintic schedule paired with a per-matrix scalar cosine gate preserves exact rotational equivariance and spectral-norm descent geometry while targeting ill-conditioned small singular values. Running the high-gain lifting steps in bf16 introduces mild overshoot risk without a safety margin, and raw-gradient cosine gating can under-step under high batch noise.",
+      "[theoretical_soundness] Pairing 3 high-gain lifting steps with 2 exact-fixed-point polish steps is a sound spectral flattening strategy, and scalar cosine gating preserves exact orthogonality and descent direction. Running high-gain early quintic steps in bf16 without an explicit >=1.02 Frobenius safety margin risks overshoot when rounding pushes singular values slightly above 1.0.",
+      "[empirical_feasibility] Lowest runtime risk and zero extra state beyond Muon: running the 3x-lift/2x-polish quintic schedule in bf16 with a gentle [0.70x, 1.20x] cosine trust gate should fly through the A750 XPU caps and reliably beat Muon. Without preconditioning, gains rely entirely on improved spectral convergence and mild step-size gating."
+    ],
+    "player_1": [
+      "[novelty] Replacing Lion's elementwise sign with a 5-step Polar quintic gives a thoughtful matrix-space generalization of asymmetric dual-rate momentum, though stacking it with soft cautious masking and a scalar cosine trust gate feels heavily heuristic. Check whether the elementwise cautious mask degrades the polar factor's singular-value conditioning compared to placing it before orthogonalization.",
+      "[novelty] Textbook kitchen-sink heuristic stack—combining Lion-style dual-rate momentum, Polar-5, a soft cautious agreement mask (1.0/0.35), Frobenius renormalization, and a bounded cosine trust scalar—almost identical to familiar incremental templates. Too many interacting ad-hoc knobs with weak structural novelty.",
+      "[theoretical_soundness] Lion's asymmetric dual-rate momentum before a non-stationary Polar quintic is rotationally equivariant and well-motivated, and the 0.35 soft cautious floor preserves directional agreement with the gradient. However, Frobenius renormalization after masking can spike the spectral norm of surviving subspaces, and the wide [0.4,1.4] cosine trust scalar double-counts alignment disagreement.",
+      "[theoretical_soundness] Lion dual-rate momentum and a non-stationary Polar quintic help responsiveness and conditioning, but applying the soft cautious mask (1.0/0.35) post-orthogonalization breaks exact polar-factor orthogonality and spectral uniformity. Moving the agreement mask before Polar-5 and tightening the [0.4, 1.4] trust-region jitter bounds would strengthen theoretical soundness.",
+      "[empirical_feasibility] Stacks four interacting heuristics (Lion dual-rate momentum, Polar quintic, cautious 0.35-floor masking with Frobenius renorm, and a wide [0.4, 1.4] cosine trust scalar), which historically increases out-of-the-box over-damping and hyperparameter sensitivity at 3200 steps. Dropping either the mask or the wide cosine swing would improve empirical reliability."
+    ],
+    "player_2": [
+      "[novelty] Combining full elementwise Adam normalization with Polar Express and cautious decoupled weight decay is a straightforward synthesis of known components, but elementwise variance scaling breaks rotational equivariance before the polar map. Test whether tempering the second-moment exponent or applying it as a symmetric pullback preserves cleaner spectral geometry.",
+      "[novelty] Stacks three off-the-shelf components—elementwise Adam variance normalization, Polar Express, and 2x cautious weight decay—without a unified geometric metric. Dividing elementwise before orthogonalization breaks rotational equivariance and risks amplifying low-variance noise into the polar factor.",
+      "[theoretical_soundness] Applying untempered full Adam variance normalization m/sqrt(v) pre-polar without an outer pullback destroys rotational equivariance and forfeits the strict descent guarantee when coordinate variances span orders of magnitude. Cautious decoupled weight decay is clean, but a symmetric damped pullback is needed to preserve valid descent geometry.",
+      "[theoretical_soundness] Full elementwise Adam normalization in fp32 before Polar Express strongly compresses coordinate-wise ill-conditioning while 2x cautious weight decay avoids anti-gradient conflict. However, omitting a symmetric post-polar pullback or variance tempering can amplify noisy low-variance coordinates prior to orthogonalization and break exact steepest-descent duality.",
+      "[empirical_feasibility] Strongest direct attack on ill-conditioning by pairing full Adam variance normalization with 5-step Polar Express and cautious weight decay. Watch two risks on A750 XPU: untempered 1/sqrt(v_hat) can amplify low-variance noise prior to orthogonalization, and running all 5 quintic matmuls in fp32 may tighten wall-clock headroom against the r3 cap."
+    ],
+    "player_3": [
+      "[novelty] Using cross-layer normalized Barzilai-Borwein trajectory curvature scaling (sqrt(BB1*BB2) powered 0.35) to reallocate step size from sharp layers to flatter layers is the strongest genuine algorithmic innovation in this batch, bringing quasi-Newton step-size geometry to Polar Express. Monitor memory overhead and noise sensitivity in ||m_t - m_{t-1}||_F when mini-batch gradients oscillate.",
+      "[novelty] Most original proposal in Episode 3: cross-layer normalized Barzilai-Borwein secant curvature scaling (sqrt(BB1*BB2) = ||dW||_F / ||dm||_F) reallocates step budget from high-curvature to flatter layers while preserving full rotational equivariance inside Polar Express. Watch the EMA lag from using m_t - m_{t-1} instead of raw gradient differences and guard the denominator against vanishing steps.",
+      "[theoretical_soundness] Using the geometric-mean Barzilai-Borwein ratio sqrt(BB1*BB2) = ||dW||_F / ||dm||_F cleverly eliminates the sign-indefinite inner product s^T y while preserving exact per-layer spectral-norm descent geometry. Using momentum differences instead of gradient differences couples the curvature estimate to EMA decay, so clamping [0.65,1.55] and cross-layer normalization are essential safeguards.",
+      "[theoretical_soundness] Geometric-mean Barzilai-Borwein scaling (sqrt(BB1*BB2)) with 0.35 tempering and [0.65, 1.55] clamping preserves rotational equivariance and descent direction while adapting step sizes to layerwise curvature. Using momentum differences ||m_t - m_{t-1}||_F rather than gradient differences can bias the inverse-Hessian estimate, so add a safe epsilon floor for near-stationary layers.",
+      "[empirical_feasibility] Well-bounded cross-layer Barzilai-Borwein scaling (exp 0.35, clamp [0.65, 1.55]) safely reallocates step size across layers with differing curvature, though storing W_{t-1} and m_{t-1} increases memory bandwidth. Mini-batch noise in ||m_t - m_{t-1}||_F can still jitter inter-layer ratios, and it does not directly fix intra-layer ill-conditioning."
+    ],
+    "player_4": [
+      "[novelty] Blending two Frobenius-normalized momentum buffers via a sync-free cosine-agreement gate (w_fast = 0.35 + 0.35*(1 - cos_sim)) is a clean, fully rotationally equivariant adaptive timescale mechanism that matches the symmetry of Polar Express. Watch whether the gate saturates near steady states or reacts too slowly to sudden curvature shifts.",
+      "[novelty] Clean, cohesive, and strictly rotationally equivariant: adapting the effective momentum horizon via cosine agreement between fast (0.80) and slow (0.97) buffers directly targets curvature/phase transitions without extra gating clutter. Verify the upper weight clamp when cos_sim < 0 so w_fast stays within [0, 1] for a true convex blend.",
+      "[theoretical_soundness] Blending two rotationally equivariant momentum buffers (0.80/0.97) via a sync-free cosine gate before fp32 Polar Express preserves exact spectral-norm steepest-descent geometry while adapting cleanly between ravines and curvature turns. Note that when cos_sim approaches -1, w_fast = 0.35 + 0.35*(1-cos_sim) reaches 1.05, so clamping w_fast to [0,1] avoids slight extrapolation against the slow buffer.",
+      "[theoretical_soundness] Every component preserves exact rotational equivariance and fp32 Polar Express eliminates bf16 polynomial drift, making ChronoPolar theoretically very clean (watch XPU wall-clock cost of fp32 matmuls). Ensure w_fast is clamped to [0, 1] because negative cosine similarity pushes 0.35 + 0.35*(1 - cos_sim) above 1.0, assigning negative weight to the slow EMA.",
+      "[empirical_feasibility] Clean, rotationally equivariant adaptive-horizon momentum blending with no unstable division traps, making it robust out-of-the-box at moderate overhead. Its main ceiling on this benchmark is the lack of diagonal or row/col preconditioning for ill-conditioned matrices, plus slightly higher cost from fp32 Polar Express matmuls."
+    ]
+  },
+  "g8_critic_capitals_after_r1_trades": {
+    "critic_00": 68.3,
+    "critic_01": 69.44,
+    "critic_02": 72.0,
+    "critic_03": 59.3,
+    "critic_04": 61.61
+  },
+  "g8_critic_holdings": {
+    "critic_00": {
+      "player_2": 14.7313,
+      "player_4": 46.9911,
+      "player_0": 9.5419,
+      "player_3": 53.4926,
+      "player_1": 26.177
+    },
+    "critic_01": {
+      "player_2": 18.3607,
+      "player_4": 39.757,
+      "player_0": 28.6012,
+      "player_3": 43.3003,
+      "player_1": 10.914
+    },
+    "critic_02": {
+      "player_4": 37.1989,
+      "player_0": 50.2109,
+      "player_3": 19.6506,
+      "player_1": 25.0299
+    },
+    "critic_03": {
+      "player_2": 88.3089,
+      "player_4": 36.3566,
+      "player_0": 36.8049,
+      "player_3": 28.7967,
+      "player_1": 26.2944
+    },
+    "critic_04": {
+      "player_2": 58.1276,
+      "player_4": 26.7345,
+      "player_0": 50.1591,
+      "player_3": 29.417,
+      "player_1": 27.0895
+    }
+  },
+  "g9_critic_capitals_after_r1_trades": {
+    "critic_00": 391.32,
+    "critic_01": 343.53,
+    "critic_02": 248.84,
+    "critic_03": 122.03,
+    "critic_04": 129.23
+  },
+  "g9_critic_holdings": {
+    "critic_00": {
+      "player_2": 82.8271,
+      "player_4": 254.9632,
+      "player_0": 68.7022,
+      "player_3": 304.343,
+      "player_1": 174.8221
+    },
+    "critic_01": {
+      "player_2": 112.3257,
+      "player_4": 187.6413,
+      "player_0": 168.3922,
+      "player_3": 200.8057,
+      "player_1": 66.5033
+    },
+    "critic_02": {
+      "player_2": 5.5888,
+      "player_4": 126.271,
+      "player_0": 183.6808,
+      "player_3": 56.1552,
+      "player_1": 89.163
+    },
+    "critic_03": {
+      "player_2": 221.244,
+      "player_4": 70.4897,
+      "player_0": 72.4588,
+      "player_3": 45.6669,
+      "player_1": 45.4444
+    },
+    "critic_04": {
+      "player_2": 155.7536,
+      "player_4": 50.0005,
+      "player_0": 104.478,
+      "player_3": 46.4856,
+      "player_1": 45.1436
+    }
+  }
+}

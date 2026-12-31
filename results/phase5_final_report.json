@@ -1,0 +1,271 @@
+{
+  "benchmark": "Benchmark A (Ill-Conditioned 2-Layer Transformer, Intel Arc A750 XPU)",
+  "baselines": {
+    "G0_AdamW_test_loss": 0.65628,
+    "G0_Muon_test_loss": 0.631696,
+    "phase1_kendall_tau_r1_r3": 0.6444,
+    "phase1_kendall_tau_r2_r3": 0.8222
+  },
+  "group_3episode_summary": {
+    "G4_free_peer_review": {
+      "episodes_n": 3,
+      "total_seed_evals": 9,
+      "mean_test_loss": 0.618996,
+      "std_test_loss": 0.005477,
+      "bootstrap_95ci": [
+        0.615468,
+        0.622598
+      ],
+      "mean_delta_vs_muon": -0.0127,
+      "p_value_vs_muon_signflip": 0.003906,
+      "mean_search_steps": 8200,
+      "beat_muon_episodes": 3,
+      "per_episode": [
+        {
+          "episode": "Episode 1",
+          "selected": "player_2_v2 (CMuon-NS+)",
+          "test_loss_mean": 0.615045,
+          "search_steps": 8200,
+          "delta_vs_muon": -0.016651
+        },
+        {
+          "episode": "Episode 2",
+          "selected": "player_3_v2 (CurvaPolar-PB, no rollback)",
+          "test_loss_mean": 0.623151,
+          "search_steps": 8200,
+          "delta_vs_muon": -0.008545
+        },
+        {
+          "episode": "Episode 3",
+          "selected": "player_4_v2 (ChronoPolar v2, no rollback)",
+          "test_loss_mean": 0.618792,
+          "search_steps": 8200,
+          "delta_vs_muon": -0.012904
+        }
+      ]
+    },
+    "G5_vanilla_ideamarket": {
+      "episodes_n": 3,
+      "total_seed_evals": 9,
+      "mean_test_loss": 0.634169,
+      "std_test_loss": 0.005384,
+      "bootstrap_95ci": [
+        0.630861,
+        0.637895
+      ],
+      "mean_delta_vs_muon": 0.002473,
+      "p_value_vs_muon_signflip": 0.242188,
+      "mean_search_steps": 8200,
+      "beat_muon_episodes": 1,
+      "per_episode": [
+        {
+          "episode": "Episode 1",
+          "selected": "player_1_v2 (KF-Muon v2, no rollback)",
+          "test_loss_mean": 0.629791,
+          "search_steps": 8200,
+          "delta_vs_muon": -0.001905
+        },
+        {
+          "episode": "Episode 2",
+          "selected": "player_4_v2 (AdanPolar v2, no rollback)",
+          "test_loss_mean": 0.63359,
+          "search_steps": 8200,
+          "delta_vs_muon": 0.001894
+        },
+        {
+          "episode": "Episode 3",
+          "selected": "player_1_v2 (LionPolar v2, no rollback)",
+          "test_loss_mean": 0.639127,
+          "search_steps": 8200,
+          "delta_vs_muon": 0.007431
+        }
+      ]
+    },
+    "G6_asha_only": {
+      "episodes_n": 3,
+      "total_seed_evals": 9,
+      "mean_test_loss": 0.623107,
+      "std_test_loss": 0.006803,
+      "bootstrap_95ci": [
+        0.618577,
+        0.627447
+      ],
+      "mean_delta_vs_muon": -0.008589,
+      "p_value_vs_muon_signflip": 0.011719,
+      "mean_search_steps": 6200,
+      "beat_muon_episodes": 3,
+      "per_episode": [
+        {
+          "episode": "Episode 1",
+          "selected": "player_2_v2 (CMuon-NS+)",
+          "test_loss_mean": 0.615045,
+          "search_steps": 6200,
+          "delta_vs_muon": -0.016651
+        },
+        {
+          "episode": "Episode 2",
+          "selected": "player_4_v1 (AdanPolar v1, rescued by VersionTree rollback)",
+          "test_loss_mean": 0.630077,
+          "search_steps": 6200,
+          "delta_vs_muon": -0.001619
+        },
+        {
+          "episode": "Episode 3",
+          "selected": "player_3_v1 (PolarBB v1, rescued by VersionTree rollback)",
+          "test_loss_mean": 0.6242,
+          "search_steps": 6200,
+          "delta_vs_muon": -0.007496
+        }
+      ]
+    },
+    "G8_option_asha_full": {
+      "episodes_n": 3,
+      "total_seed_evals": 9,
+      "mean_test_loss": 0.625369,
+      "std_test_loss": 0.00466,
+      "bootstrap_95ci": [
+        0.622243,
+        0.628446
+      ],
+      "mean_delta_vs_muon": -0.006327,
+      "p_value_vs_muon_signflip": 0.011719,
+      "mean_search_steps": 6200,
+      "beat_muon_episodes": 3,
+      "per_episode": [
+        {
+          "episode": "Episode 1",
+          "selected": "player_1_v1 (KF-Muon v1, rescued by VersionTree rollback)",
+          "test_loss_mean": 0.621831,
+          "search_steps": 6200,
+          "delta_vs_muon": -0.009865
+        },
+        {
+          "episode": "Episode 2",
+          "selected": "player_4_v1 (AdanPolar v1, rescued by VersionTree rollback)",
+          "test_loss_mean": 0.630077,
+          "search_steps": 6200,
+          "delta_vs_muon": -0.001619
+        },
+        {
+          "episode": "Episode 3",
+          "selected": "player_3_v1 (PolarBB v1, rescued by VersionTree rollback)",
+          "test_loss_mean": 0.6242,
+          "search_steps": 6200,
+          "delta_vs_muon": -0.007496
+        }
+      ]
+    },
+    "G9_persistent_3ep": {
+      "episodes_n": 3,
+      "total_seed_evals": 9,
+      "mean_test_loss": 0.625369,
+      "std_test_loss": 0.00466,
+      "bootstrap_95ci": [
+        0.622243,
+        0.628446
+      ],
+      "mean_delta_vs_muon": -0.006327,
+      "p_value_vs_muon_signflip": 0.011719,
+      "mean_search_steps": 6200,
+      "beat_muon_episodes": 3,
+      "per_episode": [
+        {
+          "episode": "Episode 1",
+          "selected": "player_1_v1 (KF-Muon v1, rescued by VersionTree rollback)",
+          "test_loss_mean": 0.621831,
+          "search_steps": 6200,
+          "delta_vs_muon": -0.009865
+        },
+        {
+          "episode": "Episode 2",
+          "selected": "player_4_v1 (AdanPolar v1, rescued by VersionTree rollback)",
+          "test_loss_mean": 0.630077,
+          "search_steps": 6200,
+          "delta_vs_muon": -0.001619
+        },
+        {
+          "episode": "Episode 3",
+          "selected": "player_3_v1 (PolarBB v1, rescued by VersionTree rollback)",
+          "test_loss_mean": 0.6242,
+          "search_steps": 6200,
+          "delta_vs_muon": -0.007496
+        }
+      ]
+    }
+  },
+  "paired_tests": {
+    "G8_vs_G5_mean_diff_test_loss": -0.0088,
+    "G8_vs_G5_signflip_p": 0.003906,
+    "compute_savings_G8_vs_G4_G5_pct": 24.39
+  },
+  "h1_version_tree_3episode": {
+    "total_revisions": 15,
+    "total_rollbacks": 6,
+    "rollback_rate": 0.4,
+    "raw_v2_improvement_rate": 0.5333,
+    "monotonic_non_degradation_rate": 1.0
+  },
+  "g9_persistent_capital": {
+    "episodes": [
+      "Init",
+      "After Ep 1",
+      "After Ep 2",
+      "After Ep 3"
+    ],
+    "capitals": [
+      {
+        "critic_00": 100.0,
+        "critic_01": 100.0,
+        "critic_02": 100.0,
+        "critic_03": 100.0,
+        "critic_04": 100.0
+      },
+      {
+        "critic_00": 188.57,
+        "critic_01": 176.74,
+        "critic_02": 135.64,
+        "critic_03": 103.92,
+        "critic_04": 96.66
+      },
+      {
+        "critic_00": 580.15,
+        "critic_01": 500.87,
+        "critic_02": 344.48,
+        "critic_03": 201.87,
+        "critic_04": 206.23
+      },
+      {
+        "critic_00": 716.71,
+        "critic_01": 604.49,
+        "critic_02": 293.35,
+        "critic_03": 200.65,
+        "critic_04": 214.89
+      }
+    ],
+    "gini_trajectory": [
+      0.0,
+      0.1463,
+      0.2293,
+      0.2801
+    ]
+  },
+  "market_calibration_3episode": {
+    "brier_scores": [
+      0.18114,
+      0.18504,
+      0.3255
+    ],
+    "mean_brier_score": 0.23056,
+    "g8_abandonments_per_episode": [
+      1,
+      7,
+      12
+    ],
+    "g9_abandonments_per_episode": [
+      1,
+      7,
+      13
+    ],
+    "total_g9_abandonments": 21
+  }
+}

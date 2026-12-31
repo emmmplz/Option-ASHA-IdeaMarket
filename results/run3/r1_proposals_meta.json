@@ -1,0 +1,48 @@
+{
+  "run_id": "run3",
+  "round": 1,
+  "blind_map": {
+    "Ep3_Idea_A": "player_2",
+    "Ep3_Idea_B": "player_4",
+    "Ep3_Idea_C": "player_0",
+    "Ep3_Idea_D": "player_3",
+    "Ep3_Idea_E": "player_1"
+  },
+  "proposals": {
+    "player_0": {
+      "version": "v1",
+      "blind_id": "Ep3_Idea_C",
+      "title": "AlignMuon (Hybrid 3-Lift + 2-Polish Quintic + Cosine-Alignment Trust Gating)",
+      "idea": "Hybrid 5-step quintic schedule (3x high-gain Muon lifting steps + 2x exact-fixed-point polish steps) with per-matrix momentum-gradient cosine-alignment trust-region gating in [0.70x, 1.20x] in bf16.",
+      "code_file": "results/run3/code/player_0_v1.py"
+    },
+    "player_1": {
+      "version": "v1",
+      "blind_id": "Ep3_Idea_E",
+      "title": "TR-LionPolar (Lion Asymmetric Dual-Rate Momentum + Polar5 + Soft Cautious Mask + Cosine Trust)",
+      "idea": "Lion asymmetric dual-rate momentum (fast candidate 0.9/0.1, slow memory 0.97/0.03) + 5-step non-stationary Polar quintic + soft cautious directional-agreement mask (1.0 aligned / 0.35 opposed, Frobenius-renormalized) + bounded cosine trust-region scalar in [0.4, 1.4].",
+      "code_file": "results/run3/code/player_1_v1.py"
+    },
+    "player_2": {
+      "version": "v1",
+      "blind_id": "Ep3_Idea_A",
+      "title": "PolarAdam-CWD (Adam Variance-Normalized Direction + Polar Express + Cautious Weight Decay)",
+      "idea": "Replaces raw momentum with full elementwise Adam variance-normalized direction (betas=(0.90, 0.99)) in fp32 before a 5-step non-stationary quintic Polar Express projection, paired with cautious decoupled weight decay (active only where W * O > 0 at 2x rate).",
+      "code_file": "results/run3/code/player_2_v1.py"
+    },
+    "player_3": {
+      "version": "v1",
+      "blind_id": "Ep3_Idea_D",
+      "title": "PolarBB (Cross-Layer Normalized Barzilai-Borwein Trajectory Curvature Scaling + Polar Express)",
+      "idea": "Combines 5-step Polar Express with cross-layer normalized Barzilai-Borwein trajectory curvature scaling sqrt(BB1*BB2) = ||W_t - W_{t-1}||_F / ||m_t - m_{t-1}||_F (powered 0.35, clamped [0.65, 1.55]) to reallocate step size from high-curvature layers to flatter layers.",
+      "code_file": "results/run3/code/player_3_v1.py"
+    },
+    "player_4": {
+      "version": "v1",
+      "blind_id": "Ep3_Idea_B",
+      "title": "ChronoPolar (Dual-Timescale Fast/Slow Momentum + Cosine-Agreement Gate + FP32 Polar Express)",
+      "idea": "Maintains two rotationally equivariant momentum buffers (fast beta=0.80, slow beta=0.97) and blends their Frobenius-normalized directions via a sync-free cosine-agreement gate w_fast = 0.35 + 0.35*(1 - cos_sim) before 5-step Polar Express in fp32.",
+      "code_file": "results/run3/code/player_4_v1.py"
+    }
+  }
+}

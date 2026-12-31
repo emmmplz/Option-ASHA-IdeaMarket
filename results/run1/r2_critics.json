@@ -1,0 +1,248 @@
+{
+  "round": 2,
+  "ex_ante": true,
+  "blind_map": {
+    "Idea_R2_A": "player_4",
+    "Idea_R2_B": "player_1",
+    "Idea_R2_C": "player_3",
+    "Idea_R2_D": "player_0",
+    "Idea_R2_E": "player_2"
+  },
+  "critics": [
+    {
+      "critic_id": "critic_00",
+      "role": "novelty",
+      "round": 2,
+      "reviews": {
+        "Idea_R2_A": {
+          "score": 7.0,
+          "beat_muon_r2_prob": 0.42,
+          "beat_muon_r3_prob": 0.35,
+          "confidence": 0.65,
+          "action": "hold",
+          "critique": "The exponentially annealed smooth tanh sign-mirror blend remains genuinely distinct from the field's convergence on pure equilibration + Polar-5, and running polar retraction on raw momentum is cleaner. However, applying diagonal RMS only as an asymmetric post-polar pullback breaks strict metric descent duality, and its weak R1 loss (0.79757) raises doubt on convergence speed."
+        },
+        "Idea_R2_B": {
+          "score": 9.0,
+          "beat_muon_r2_prob": 0.88,
+          "beat_muon_r3_prob": 0.78,
+          "confidence": 0.85,
+          "action": "buy",
+          "critique": "As the most principled double-sided diagonal-Kronecker polar retraction formulation, pairing it with a tight 0.0081-spread Polar schedule and narrower [0.2, 5.0] metric clamps directly strengthens numerical stability while preserving exact steepest-descent geometry. Combined with a dominant R1 loss (0.67776) and the fastest runtime (26.94s), it clearly leads both novelty and expected performance."
+        },
+        "Idea_R2_C": {
+          "score": 6.5,
+          "beat_muon_r2_prob": 0.45,
+          "beat_muon_r3_prob": 0.36,
+          "confidence": 0.60,
+          "action": "hold",
+          "critique": "Upgrading the global scalar SNR gate to row-wise structural SNR trust-region gating is a meaningful algorithmic refinement, though the added factored row/col pre-NS equilibration and Polar Express schedule heavily overlap with peer revisions. Without a symmetric pullback metric, the pre-NS equilibration still sacrifices steepest-descent duality while carrying the slowest R1 step time (29.90s)."
+        },
+        "Idea_R2_D": {
+          "score": 7.5,
+          "beat_muon_r2_prob": 0.58,
+          "beat_muon_r3_prob": 0.48,
+          "confidence": 0.65,
+          "action": "hold",
+          "critique": "Adding the symmetric dual-metric pullback guarantees strict descent, though it now converges closely onto KF-Muon's double-sided retraction template; the more distinctive v2 contribution is amortizing row/col variance refreshes every 4 steps with bias-correction cancellation via mean-normalization to recover XPU throughput. Watch whether the R1 timeout risk is fully resolved before scaling to r3."
+        },
+        "Idea_R2_E": {
+          "score": 7.0,
+          "beat_muon_r2_prob": 0.62,
+          "beat_muon_r3_prob": 0.50,
+          "confidence": 0.70,
+          "action": "buy",
+          "critique": "Moving soft cautious gradient-agreement gating before Newton-Schulz is a clean, original insight that preserves an uncorrupted polar-factor spectrum compared to post-hoc masking. Although its new factored row/col preconditioning converges toward the shared field template, strong R1 loss (0.77469) and fast runtime (27.14s) make it a solid contender to clear Muon."
+        }
+      }
+    },
+    {
+      "critic_id": "critic_01",
+      "role": "novelty",
+      "round": 2,
+      "reviews": {
+        "Idea_R2_A": {
+          "score": 4.5,
+          "beat_muon_r2_prob": 0.30,
+          "beat_muon_r3_prob": 0.25,
+          "confidence": 0.65,
+          "action": "abandon",
+          "critique": "Moving diagonal RMS scaling to a one-sided post-polar multiply breaks the exact metric-pullback geometry, while annealing the tanh sign blend down toward zero essentially concedes it is an ad-hoc regularizer rather than a principled mirror-descent advance. With the worst R1 loss (0.79757, worse than Muon), there is little structural novelty left to justify continued investment."
+        },
+        "Idea_R2_B": {
+          "score": 8.8,
+          "beat_muon_r2_prob": 0.88,
+          "beat_muon_r3_prob": 0.82,
+          "confidence": 0.85,
+          "action": "buy",
+          "critique": "Remains the most structurally original and coherent formulation, pairing exact double-sided Kronecker-metric polar retraction with a sharply compressed non-stationary quintic schedule (0.0081 spread on [0.01, 1.0]) and disciplined fp32 metric math. Its decisive R1 loss lead (0.67776 vs Muon's 0.78538) in 26.94s makes it the clear top buy, though the modest R1 val_acc gap warrants watching calibration through r3."
+        },
+        "Idea_R2_C": {
+          "score": 5.0,
+          "beat_muon_r2_prob": 0.45,
+          "beat_muon_r3_prob": 0.35,
+          "confidence": 0.60,
+          "action": "abandon",
+          "critique": "Still reads as an incremental wrapper stack—adopting factored row/col equilibration and Polar Express while retaining relative-norm caps, cautious weight decay, and now row-wise SNR gating without unifying them under a single metric or dual-norm objective. At 29.90s in R1, it also carries the tightest compute headroom among non-timed-out runs for modest novelty upside."
+        },
+        "Idea_R2_D": {
+          "score": 6.8,
+          "beat_muon_r2_prob": 0.60,
+          "beat_muon_r3_prob": 0.52,
+          "confidence": 0.55,
+          "action": "hold",
+          "critique": "Converges onto the symmetric dual-metric pullback D_r @ polar(D_r @ U @ D_c) @ D_c with strict-descent framing, which reduces originality relative to Idea_R2_B even though mean-normalization bias cancellation and sqrt().rsqrt() amortization are clever systems fixes. Holding to see whether eliminating the R1 timeout (188/200 steps) allows the principled pullback to translate into genuine r2/r3 loss gains."
+        },
+        "Idea_R2_E": {
+          "score": 6.2,
+          "beat_muon_r2_prob": 0.62,
+          "beat_muon_r3_prob": 0.50,
+          "confidence": 0.65,
+          "action": "hold",
+          "critique": "Moving soft cautious gating before Newton-Schulz is a clean mechanistic fix that preserves polar orthogonality, and dropping the redundant cosine trust factor removes unnecessary clutter. Still, combining pre-NS gating, factored row/col preconditioning, and a sharper quintic schedule remains a well-engineered recombination rather than a deep geometric departure like exact double-sided pullback."
+        }
+      }
+    },
+    {
+      "critic_id": "critic_02",
+      "role": "theoretical_soundness",
+      "round": 2,
+      "reviews": {
+        "Idea_R2_A": {
+          "score": 6.2,
+          "beat_muon_r2_prob": 0.36,
+          "beat_muon_r3_prob": 0.25,
+          "confidence": 0.58,
+          "action": "abandon",
+          "critique": "Moving diagonal RMS scaling outside Newton-Schulz and annealing the tanh sign blend substantially reduce spectral-norm distortion, yet entrywise post-polar scaling still lacks a strict inner-product descent guarantee against the raw gradient. Given the weakest R1 loss (0.79757), it remains dominated by symmetric Kronecker-pullback formulations."
+        },
+        "Idea_R2_B": {
+          "score": 9.2,
+          "beat_muon_r2_prob": 0.88,
+          "beat_muon_r3_prob": 0.78,
+          "confidence": 0.85,
+          "action": "buy",
+          "critique": "Pairing the exact symmetric dual-metric pullback with a non-stationary 5-step quintic Polar schedule (0.0081 spread on [0.01,1.0]) and tighter [0.2,5.0] metric clamps preserves strict steepest-descent geometry while curbing worst-case metric conditioning from 400x to 25x. Combined with its decisive R1 lead (0.67776 in 26.94s), it is the strongest candidate both theoretically and empirically."
+        },
+        "Idea_R2_C": {
+          "score": 6.6,
+          "beat_muon_r2_prob": 0.48,
+          "beat_muon_r3_prob": 0.36,
+          "confidence": 0.55,
+          "action": "hold",
+          "critique": "Replacing the global scalar SNR gate with Polar Express and factored row/col equilibration better addresses spectral ill-conditioning, though one-sided pre-NS scaling and post-NS row-wise SNR gating remain asymmetric and forfeit exact descent guarantees. Mild clamps ([0.5,2.0] and [0.65,1.15]) should keep r2/r3 dynamics stable, barring any overhead regression."
+        },
+        "Idea_R2_D": {
+          "score": 8.6,
+          "beat_muon_r2_prob": 0.68,
+          "beat_muon_r3_prob": 0.60,
+          "confidence": 0.65,
+          "action": "buy",
+          "critique": "Adding the symmetric dual-metric pullback D_r @ polar(D_r @ U @ D_c) @ D_c restores exact steepest-descent geometry under a damped diagonal-Kronecker spectral norm, and mean-normalization cleanly cancels scalar bias correction. Main caveats are mild metric staleness from 4-step amortized variance refreshes and verifying bf16 Polar-5 stability with the 1.03 safety factor after R1's timeout."
+        },
+        "Idea_R2_E": {
+          "score": 6.9,
+          "beat_muon_r2_prob": 0.56,
+          "beat_muon_r3_prob": 0.44,
+          "confidence": 0.60,
+          "action": "hold",
+          "critique": "Shifting soft cautious gating before Newton-Schulz preserves a cleaner polar-factor spectrum, but doing elementwise masking and one-sided factored preconditioning pre-NS sacrifices the formal descent guarantee that post-NS cautious masking provides. With a mild 0.35 floor, 0.25 exponent, sharp non-stationary quintic schedule, and fast R1 timing (0.77469 in 27.14s), it remains a competitive practical contender."
+        }
+      }
+    },
+    {
+      "critic_id": "critic_03",
+      "role": "theoretical_soundness",
+      "round": 2,
+      "reviews": {
+        "Idea_R2_A": {
+          "score": 6.0,
+          "beat_muon_r2_prob": 0.35,
+          "beat_muon_r3_prob": 0.30,
+          "confidence": 0.65,
+          "action": "hold",
+          "critique": "Applying diagonal RMS scaling strictly post-polar (without a matching pre-NS factor) breaks exact weighted spectral-norm pullback duality and orthogonality, though exponentially annealing the tanh sign blend toward 0.04 helps late convergence. Paired with a weak R1 loss (0.79757) and a tight 1.01 Frobenius safety factor for bf16 Polar Express steps, recovery odds against Muon remain modest."
+        },
+        "Idea_R2_B": {
+          "score": 9.2,
+          "beat_muon_r2_prob": 0.90,
+          "beat_muon_r3_prob": 0.85,
+          "confidence": 0.85,
+          "action": "buy",
+          "critique": "KF-Muon v2 preserves exact steepest-descent duality for the Kronecker-weighted spectral norm while resolving Round 1's bf16 risk by tightening clamps to [0.2, 5.0] and running the double-sided scaling and Frobenius norm matching in fp32. Combined with the 0.0081-spread non-stationary 5-step polar quintic and a commanding R1 lead (0.67776 in 26.94s), the only minor watch-out is verifying early-step quintic overshoot in native bf16."
+        },
+        "Idea_R2_C": {
+          "score": 7.4,
+          "beat_muon_r2_prob": 0.65,
+          "beat_muon_r3_prob": 0.55,
+          "confidence": 0.70,
+          "action": "buy",
+          "critique": "Pre-NS factored row/col equilibration plus the Polar Express schedule substantially improves spectral conditioning over R1 while keeping safe step-norm capping and cautious weight decay. However, post-NS row-wise SNR gating ([0.65, 1.15]) distorts row orthogonality without a symmetric metric pullback, and the 1.01 safety factor offers minimal margin against bf16 rounding in steep early quintic steps."
+        },
+        "Idea_R2_D": {
+          "score": 8.3,
+          "beat_muon_r2_prob": 0.74,
+          "beat_muon_r3_prob": 0.68,
+          "confidence": 0.72,
+          "action": "buy",
+          "critique": "Adding the symmetric dual-metric pullback D_r @ polar(D_r @ U @ D_c) @ D_c restores exact strict descent, and raising the Frobenius safety margin to 1.03 effectively guards against bf16 overshoot in the 5-step Polar quintic. Stripping fp32 casts around sqrt().rsqrt() and scaling fixes the XPU timeout, though it warrants monitoring for mild bf16 precision drift near eq_tau=0.05."
+        },
+        "Idea_R2_E": {
+          "score": 7.5,
+          "beat_muon_r2_prob": 0.68,
+          "beat_muon_r3_prob": 0.60,
+          "confidence": 0.70,
+          "action": "buy",
+          "critique": "Moving soft cautious gating (floor 0.35) before NS restores a clean polar-factor singular spectrum and pairs nicely with lightweight row/col equilibration and strong R1 momentum (0.77469 in 27.14s). Still, pre-NS gating and one-sided row/col preconditioning without a post-NS pullback slightly tilt the descent metric, and the sharper non-stationary quintic should include an explicit >1.01 Frobenius safety margin."
+        }
+      }
+    },
+    {
+      "critic_id": "critic_04",
+      "role": "empirical_feasibility",
+      "round": 2,
+      "reviews": {
+        "Idea_R2_A": {
+          "score": 6.5,
+          "beat_muon_r2_prob": 0.45,
+          "beat_muon_r3_prob": 0.42,
+          "confidence": 0.65,
+          "action": "hold",
+          "critique": "Runtime (27.98s at r1) looks safe for the r2/r3 caps and moving RMS pullback outside Polar Express is cleaner, though starting from the weakest R1 val_loss (0.79757 vs Muon 0.78538) limits confidence. It still carries more full-matrix bandwidth overhead than the factored O(m+n) candidates and depends on the annealed tanh blend schedule generalizing to 3200 steps."
+        },
+        "Idea_R2_B": {
+          "score": 9.2,
+          "beat_muon_r2_prob": 0.88,
+          "beat_muon_r3_prob": 0.82,
+          "confidence": 0.85,
+          "action": "buy",
+          "critique": "Clear standout on both empirical lead (R1 val_loss 0.67776, >0.10 below Muon) and speed (26.94s, fastest completion with safest margin for r2/r3 caps). Tightening the metric clamp from [0.05, 20.0] to [0.2, 5.0] and adopting the sharper Polar quintic schedule directly address instability risks at zero extra matmul cost."
+        },
+        "Idea_R2_C": {
+          "score": 6.2,
+          "beat_muon_r2_prob": 0.50,
+          "beat_muon_r3_prob": 0.45,
+          "confidence": 0.60,
+          "action": "hold",
+          "critique": "Slightly beats Muon in R1 (0.77977) and the factored O(m+n) row/col equilibration plus Polar Express are sensible improvements, but 29.90s at r1 was the slowest completing run. Adding row-wise SNR trust-region gating creates meaningful timeout risk against the 100s/340s XPU wall-clock caps if kernel launches are not tightly fused."
+        },
+        "Idea_R2_D": {
+          "score": 5.5,
+          "beat_muon_r2_prob": 0.35,
+          "beat_muon_r3_prob": 0.38,
+          "confidence": 0.50,
+          "action": "hold",
+          "critique": "The speedups (native bf16 matmuls, amortized 4-step variance refresh, dropping fp32 casts and pow()) are well-targeted to fix the R1 timeout (188/200 steps in 35.11s). However, pairing a R1 timeout with a newly added symmetric dual-metric pullback leaves significant execution and numerical-stability uncertainty on A750 XPU until verified in r2."
+        },
+        "Idea_R2_E": {
+          "score": 8.2,
+          "beat_muon_r2_prob": 0.72,
+          "beat_muon_r3_prob": 0.68,
+          "confidence": 0.78,
+          "action": "buy",
+          "critique": "Strong second pick with 2nd-best R1 val_loss (0.77469) and 2nd-fastest runtime (27.14s), giving comfortable headroom under the r2/r3 caps. Dropping post-NS cosine trust while moving cautious gating pre-NS and adding lightweight O(m+n) preconditioning improves both efficiency and spectral cleanliness, with only moderate hyperparameter-interaction risk from changing lr=0.017 simultaneously."
+        }
+      }
+    }
+  ]
+}

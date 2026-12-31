@@ -1,0 +1,156 @@
+{
+  "batch_id": "run2_r1_eval",
+  "stage": "run2_round1_v1_r1_200",
+  "results": [
+    {
+      "candidate_id": "run2_player_0_v1_r1",
+      "player_id": "player_0",
+      "version_id": "v1",
+      "steps": 200,
+      "ok": false,
+      "val_loss_mean": 99.0,
+      "test_loss_mean": null,
+      "total_steps_consumed": 81,
+      "total_elapsed_sec": 13.744,
+      "runs": [
+        {
+          "device": "xpu",
+          "steps_requested": 200,
+          "steps_completed": 81,
+          "timed_out": false,
+          "diverged": true,
+          "elapsed_sec": 13.744,
+          "last_train_loss": 0.719698,
+          "val_loss": 99.0,
+          "val_acc": 0.0,
+          "test_loss": null,
+          "test_acc": null,
+          "rung_history": {},
+          "ok": false,
+          "error": "Training diverged (NaN/Inf)",
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "candidate_id": "run2_player_1_v1_r1",
+      "player_id": "player_1",
+      "version_id": "v1",
+      "steps": 200,
+      "ok": true,
+      "val_loss_mean": 0.812577,
+      "test_loss_mean": null,
+      "total_steps_consumed": 200,
+      "total_elapsed_sec": 18.644,
+      "runs": [
+        {
+          "device": "xpu",
+          "steps_requested": 200,
+          "steps_completed": 200,
+          "timed_out": false,
+          "diverged": false,
+          "elapsed_sec": 18.644,
+          "last_train_loss": 0.874,
+          "val_loss": 0.812577,
+          "val_acc": 0.705566,
+          "test_loss": null,
+          "test_acc": null,
+          "rung_history": {},
+          "ok": true,
+          "error": null,
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "candidate_id": "run2_player_2_v1_r1",
+      "player_id": "player_2",
+      "version_id": "v1",
+      "steps": 200,
+      "ok": true,
+      "val_loss_mean": 0.784007,
+      "test_loss_mean": null,
+      "total_steps_consumed": 200,
+      "total_elapsed_sec": 17.845,
+      "runs": [
+        {
+          "device": "xpu",
+          "steps_requested": 200,
+          "steps_completed": 200,
+          "timed_out": false,
+          "diverged": false,
+          "elapsed_sec": 17.845,
+          "last_train_loss": 0.86946,
+          "val_loss": 0.784007,
+          "val_acc": 0.718262,
+          "test_loss": null,
+          "test_acc": null,
+          "rung_history": {},
+          "ok": true,
+          "error": null,
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "candidate_id": "run2_player_3_v1_r1",
+      "player_id": "player_3",
+      "version_id": "v1",
+      "steps": 200,
+      "ok": true,
+      "val_loss_mean": 0.800528,
+      "test_loss_mean": null,
+      "total_steps_consumed": 200,
+      "total_elapsed_sec": 21.822,
+      "runs": [
+        {
+          "device": "xpu",
+          "steps_requested": 200,
+          "steps_completed": 200,
+          "timed_out": false,
+          "diverged": false,
+          "elapsed_sec": 21.822,
+          "last_train_loss": 0.860528,
+          "val_loss": 0.800528,
+          "val_acc": 0.71582,
+          "test_loss": null,
+          "test_acc": null,
+          "rung_history": {},
+          "ok": true,
+          "error": null,
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "candidate_id": "run2_player_4_v1_r1",
+      "player_id": "player_4",
+      "version_id": "v1",
+      "steps": 200,
+      "ok": true,
+      "val_loss_mean": 0.681927,
+      "test_loss_mean": null,
+      "total_steps_consumed": 200,
+      "total_elapsed_sec": 16.843,
+      "runs": [
+        {
+          "device": "xpu",
+          "steps_requested": 200,
+          "steps_completed": 200,
+          "timed_out": false,
+          "diverged": false,
+          "elapsed_sec": 16.843,
+          "last_train_loss": 0.849956,
+          "val_loss": 0.681927,
+          "val_acc": 0.720215,
+          "test_loss": null,
+          "test_acc": null,
+          "rung_history": {},
+          "ok": true,
+          "error": null,
+          "seed": 42
+        }
+      ]
+    }
+  ]
+}

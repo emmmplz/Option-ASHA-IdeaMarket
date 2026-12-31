@@ -1,0 +1,1578 @@
+{
+  "lambda_1_sweep": {
+    "G8": {
+      "0.5": {
+        "lambda_1": 0.5,
+        "lambda_2": 0.2,
+        "episodes": [
+          {
+            "r1_scores": {
+              "player_0": 0.5504,
+              "player_1": 0.8132,
+              "player_2": 0.0955,
+              "player_3": 0.1281,
+              "player_4": 0.1849
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_0"
+            ],
+            "r2_scores": {
+              "player_1": 1.0,
+              "player_0": 0.0
+            },
+            "winner_player": "player_1",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.701718,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.621831,
+            "test_loss_seeds": [
+              0.616925,
+              0.625534,
+              0.623035
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_1": 0.1632,
+              "player_2": 0.1093,
+              "player_3": 0.5461,
+              "player_4": 0.8491
+            },
+            "promoted_to_r2": [
+              "player_4",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_4": 1.0,
+              "player_3": 0.0
+            },
+            "winner_player": "player_4",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.631526,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.630077,
+            "test_loss_seeds": [
+              0.626606,
+              0.629561,
+              0.634063
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_0": 0.733,
+              "player_1": 0.5,
+              "player_2": 0.5202,
+              "player_3": 0.729,
+              "player_4": 0.5
+            },
+            "promoted_to_r2": [
+              "player_0",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_0": 0.0,
+              "player_3": 1.0
+            },
+            "winner_player": "player_3",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.724613,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.6242,
+            "test_loss_seeds": [
+              0.620713,
+              0.625033,
+              0.626855
+            ]
+          }
+        ],
+        "all_heldout_evaluated": true,
+        "summary": {
+          "n_seeds": 9,
+          "mean_test_loss": 0.625369,
+          "sd_test_loss": 0.004943,
+          "ci_95": [
+            0.622295,
+            0.628383
+          ],
+          "delta_vs_muon": -0.006327,
+          "p_vs_muon": 0.003906,
+          "delta_vs_g5": -0.0088,
+          "p_vs_g5": 0.003906,
+          "delta_vs_g6": 0.002262,
+          "p_vs_g6": 0.25
+        }
+      },
+      "0.4": {
+        "lambda_1": 0.4,
+        "lambda_2": 0.2,
+        "episodes": [
+          {
+            "r1_scores": {
+              "player_0": 0.4605,
+              "player_1": 0.8506,
+              "player_2": 0.1146,
+              "player_3": 0.1322,
+              "player_4": 0.148
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_0"
+            ],
+            "r2_scores": {
+              "player_1": 1.0,
+              "player_0": 0.0
+            },
+            "winner_player": "player_1",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.701718,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.621831,
+            "test_loss_seeds": [
+              0.616925,
+              0.625534,
+              0.623035
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_1": 0.1306,
+              "player_2": 0.1312,
+              "player_3": 0.4553,
+              "player_4": 0.8793
+            },
+            "promoted_to_r2": [
+              "player_4",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_4": 1.0,
+              "player_3": 0.0
+            },
+            "winner_player": "player_4",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.631526,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.630077,
+            "test_loss_seeds": [
+              0.626606,
+              0.629561,
+              0.634063
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_0": 0.7228,
+              "player_1": 0.6,
+              "player_2": 0.4525,
+              "player_3": 0.7204,
+              "player_4": 0.4
+            },
+            "promoted_to_r2": [
+              "player_0",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_0": 0.0,
+              "player_3": 1.0
+            },
+            "winner_player": "player_3",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.724613,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.6242,
+            "test_loss_seeds": [
+              0.620713,
+              0.625033,
+              0.626855
+            ]
+          }
+        ],
+        "all_heldout_evaluated": true,
+        "summary": {
+          "n_seeds": 9,
+          "mean_test_loss": 0.625369,
+          "sd_test_loss": 0.004943,
+          "ci_95": [
+            0.622295,
+            0.628383
+          ],
+          "delta_vs_muon": -0.006327,
+          "p_vs_muon": 0.003906,
+          "delta_vs_g5": -0.0088,
+          "p_vs_g5": 0.003906,
+          "delta_vs_g6": 0.002262,
+          "p_vs_g6": 0.25
+        }
+      },
+      "0.3": {
+        "lambda_1": 0.3,
+        "lambda_2": 0.2,
+        "episodes": [
+          {
+            "r1_scores": {
+              "player_0": 0.3705,
+              "player_1": 0.8879,
+              "player_2": 0.1337,
+              "player_3": 0.1363,
+              "player_4": 0.111
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_0"
+            ],
+            "r2_scores": {
+              "player_1": 1.0,
+              "player_0": 0.0
+            },
+            "winner_player": "player_1",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.701718,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.621831,
+            "test_loss_seeds": [
+              0.616925,
+              0.625534,
+              0.623035
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_1": 0.0979,
+              "player_2": 0.1531,
+              "player_3": 0.3646,
+              "player_4": 0.9095
+            },
+            "promoted_to_r2": [
+              "player_4",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_4": 1.0,
+              "player_3": 0.0
+            },
+            "winner_player": "player_4",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.631526,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.630077,
+            "test_loss_seeds": [
+              0.626606,
+              0.629561,
+              0.634063
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_0": 0.7127,
+              "player_1": 0.7,
+              "player_2": 0.3849,
+              "player_3": 0.7117,
+              "player_4": 0.3
+            },
+            "promoted_to_r2": [
+              "player_0",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_0": 0.0,
+              "player_3": 1.0
+            },
+            "winner_player": "player_3",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.724613,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.6242,
+            "test_loss_seeds": [
+              0.620713,
+              0.625033,
+              0.626855
+            ]
+          }
+        ],
+        "all_heldout_evaluated": true,
+        "summary": {
+          "n_seeds": 9,
+          "mean_test_loss": 0.625369,
+          "sd_test_loss": 0.004943,
+          "ci_95": [
+            0.622295,
+            0.628383
+          ],
+          "delta_vs_muon": -0.006327,
+          "p_vs_muon": 0.003906,
+          "delta_vs_g5": -0.0088,
+          "p_vs_g5": 0.003906,
+          "delta_vs_g6": 0.002262,
+          "p_vs_g6": 0.25
+        }
+      },
+      "0.2": {
+        "lambda_1": 0.2,
+        "lambda_2": 0.2,
+        "episodes": [
+          {
+            "r1_scores": {
+              "player_0": 0.2806,
+              "player_1": 0.9253,
+              "player_2": 0.1528,
+              "player_3": 0.1404,
+              "player_4": 0.074
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_0"
+            ],
+            "r2_scores": {
+              "player_1": 1.0,
+              "player_0": 0.0
+            },
+            "winner_player": "player_1",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.701718,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.621831,
+            "test_loss_seeds": [
+              0.616925,
+              0.625534,
+              0.623035
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_1": 0.0653,
+              "player_2": 0.1749,
+              "player_3": 0.2738,
+              "player_4": 0.9397
+            },
+            "promoted_to_r2": [
+              "player_4",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_4": 1.0,
+              "player_3": 0.0
+            },
+            "winner_player": "player_4",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.631526,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.630077,
+            "test_loss_seeds": [
+              0.626606,
+              0.629561,
+              0.634063
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_0": 0.7026,
+              "player_1": 0.8,
+              "player_2": 0.3172,
+              "player_3": 0.7031,
+              "player_4": 0.2
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_1": 0.2,
+              "player_3": 0.8
+            },
+            "winner_player": "player_3",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.724613,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.6242,
+            "test_loss_seeds": [
+              0.620713,
+              0.625033,
+              0.626855
+            ]
+          }
+        ],
+        "all_heldout_evaluated": true,
+        "summary": {
+          "n_seeds": 9,
+          "mean_test_loss": 0.625369,
+          "sd_test_loss": 0.004943,
+          "ci_95": [
+            0.622295,
+            0.628383
+          ],
+          "delta_vs_muon": -0.006327,
+          "p_vs_muon": 0.003906,
+          "delta_vs_g5": -0.0088,
+          "p_vs_g5": 0.003906,
+          "delta_vs_g6": 0.002262,
+          "p_vs_g6": 0.25
+        }
+      },
+      "0.1": {
+        "lambda_1": 0.1,
+        "lambda_2": 0.2,
+        "episodes": [
+          {
+            "r1_scores": {
+              "player_0": 0.1907,
+              "player_1": 0.9626,
+              "player_2": 0.1719,
+              "player_3": 0.1445,
+              "player_4": 0.037
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_0"
+            ],
+            "r2_scores": {
+              "player_1": 1.0,
+              "player_0": 0.0
+            },
+            "winner_player": "player_1",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.701718,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.621831,
+            "test_loss_seeds": [
+              0.616925,
+              0.625534,
+              0.623035
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_1": 0.0326,
+              "player_2": 0.1968,
+              "player_3": 0.183,
+              "player_4": 0.9698
+            },
+            "promoted_to_r2": [
+              "player_4",
+              "player_2"
+            ],
+            "r2_scores": {
+              "player_4": 1.0,
+              "player_2": 0.0
+            },
+            "winner_player": "player_4",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.631526,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.630077,
+            "test_loss_seeds": [
+              0.626606,
+              0.629561,
+              0.634063
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_0": 0.6924,
+              "player_1": 0.9,
+              "player_2": 0.2496,
+              "player_3": 0.6945,
+              "player_4": 0.1
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_1": 0.2,
+              "player_3": 0.8
+            },
+            "winner_player": "player_3",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.724613,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.6242,
+            "test_loss_seeds": [
+              0.620713,
+              0.625033,
+              0.626855
+            ]
+          }
+        ],
+        "all_heldout_evaluated": true,
+        "summary": {
+          "n_seeds": 9,
+          "mean_test_loss": 0.625369,
+          "sd_test_loss": 0.004943,
+          "ci_95": [
+            0.622295,
+            0.628383
+          ],
+          "delta_vs_muon": -0.006327,
+          "p_vs_muon": 0.003906,
+          "delta_vs_g5": -0.0088,
+          "p_vs_g5": 0.003906,
+          "delta_vs_g6": 0.002262,
+          "p_vs_g6": 0.25
+        }
+      },
+      "0.0": {
+        "lambda_1": 0.0,
+        "lambda_2": 0.2,
+        "episodes": [
+          {
+            "r1_scores": {
+              "player_0": 0.1008,
+              "player_1": 1.0,
+              "player_2": 0.191,
+              "player_3": 0.1486,
+              "player_4": 0.0
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_2"
+            ],
+            "r2_scores": {
+              "player_1": 0.2,
+              "player_2": 0.8
+            },
+            "winner_player": "player_2",
+            "winner_version": "v2",
+            "rolled_back": false,
+            "r2_effective_val_loss": 0.690669,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.615045,
+            "test_loss_seeds": [
+              0.611246,
+              0.615834,
+              0.618056
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_1": 0.0,
+              "player_2": 0.2187,
+              "player_3": 0.0922,
+              "player_4": 1.0
+            },
+            "promoted_to_r2": [
+              "player_4",
+              "player_2"
+            ],
+            "r2_scores": {
+              "player_4": 1.0,
+              "player_2": 0.0
+            },
+            "winner_player": "player_4",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.631526,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.630077,
+            "test_loss_seeds": [
+              0.626606,
+              0.629561,
+              0.634063
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_0": 0.6823,
+              "player_1": 1.0,
+              "player_2": 0.1819,
+              "player_3": 0.6858,
+              "player_4": 0.0
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_1": 0.2,
+              "player_3": 0.8
+            },
+            "winner_player": "player_3",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.724613,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.6242,
+            "test_loss_seeds": [
+              0.620713,
+              0.625033,
+              0.626855
+            ]
+          }
+        ],
+        "all_heldout_evaluated": true,
+        "summary": {
+          "n_seeds": 9,
+          "mean_test_loss": 0.623107,
+          "sd_test_loss": 0.007216,
+          "ci_95": [
+            0.618549,
+            0.627432
+          ],
+          "delta_vs_muon": -0.008589,
+          "p_vs_muon": 0.003906,
+          "delta_vs_g5": -0.011062,
+          "p_vs_g5": 0.003906,
+          "delta_vs_g6": 0.0,
+          "p_vs_g6": 1.0
+        }
+      }
+    },
+    "G9": {
+      "0.5": {
+        "lambda_1": 0.5,
+        "lambda_2": 0.2,
+        "episodes": [
+          {
+            "r1_scores": {
+              "player_0": 0.5504,
+              "player_1": 0.8132,
+              "player_2": 0.0955,
+              "player_3": 0.1281,
+              "player_4": 0.1849
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_0"
+            ],
+            "r2_scores": {
+              "player_1": 1.0,
+              "player_0": 0.0
+            },
+            "winner_player": "player_1",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.701718,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.621831,
+            "test_loss_seeds": [
+              0.616925,
+              0.625534,
+              0.623035
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_1": 0.1855,
+              "player_2": 0.1093,
+              "player_3": 0.5461,
+              "player_4": 0.8962
+            },
+            "promoted_to_r2": [
+              "player_4",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_4": 1.0,
+              "player_3": 0.0
+            },
+            "winner_player": "player_4",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.631526,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.630077,
+            "test_loss_seeds": [
+              0.626606,
+              0.629561,
+              0.634063
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_0": 0.6281,
+              "player_1": 0.5,
+              "player_2": 0.3381,
+              "player_3": 0.753,
+              "player_4": 0.5
+            },
+            "promoted_to_r2": [
+              "player_3",
+              "player_0"
+            ],
+            "r2_scores": {
+              "player_3": 1.0,
+              "player_0": 0.0
+            },
+            "winner_player": "player_3",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.724613,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.6242,
+            "test_loss_seeds": [
+              0.620713,
+              0.625033,
+              0.626855
+            ]
+          }
+        ],
+        "all_heldout_evaluated": true,
+        "summary": {
+          "n_seeds": 9,
+          "mean_test_loss": 0.625369,
+          "sd_test_loss": 0.004943,
+          "ci_95": [
+            0.622295,
+            0.628383
+          ],
+          "delta_vs_muon": -0.006327,
+          "p_vs_muon": 0.003906,
+          "delta_vs_g5": -0.0088,
+          "p_vs_g5": 0.003906,
+          "delta_vs_g6": 0.002262,
+          "p_vs_g6": 0.25
+        }
+      },
+      "0.4": {
+        "lambda_1": 0.4,
+        "lambda_2": 0.2,
+        "episodes": [
+          {
+            "r1_scores": {
+              "player_0": 0.4605,
+              "player_1": 0.8506,
+              "player_2": 0.1146,
+              "player_3": 0.1322,
+              "player_4": 0.148
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_0"
+            ],
+            "r2_scores": {
+              "player_1": 1.0,
+              "player_0": 0.0
+            },
+            "winner_player": "player_1",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.701718,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.621831,
+            "test_loss_seeds": [
+              0.616925,
+              0.625534,
+              0.623035
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_1": 0.1484,
+              "player_2": 0.1312,
+              "player_3": 0.4553,
+              "player_4": 0.917
+            },
+            "promoted_to_r2": [
+              "player_4",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_4": 1.0,
+              "player_3": 0.0
+            },
+            "winner_player": "player_4",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.631526,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.630077,
+            "test_loss_seeds": [
+              0.626606,
+              0.629561,
+              0.634063
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_0": 0.6389,
+              "player_1": 0.6,
+              "player_2": 0.3068,
+              "player_3": 0.7396,
+              "player_4": 0.4
+            },
+            "promoted_to_r2": [
+              "player_3",
+              "player_0"
+            ],
+            "r2_scores": {
+              "player_3": 1.0,
+              "player_0": 0.0
+            },
+            "winner_player": "player_3",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.724613,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.6242,
+            "test_loss_seeds": [
+              0.620713,
+              0.625033,
+              0.626855
+            ]
+          }
+        ],
+        "all_heldout_evaluated": true,
+        "summary": {
+          "n_seeds": 9,
+          "mean_test_loss": 0.625369,
+          "sd_test_loss": 0.004943,
+          "ci_95": [
+            0.622295,
+            0.628383
+          ],
+          "delta_vs_muon": -0.006327,
+          "p_vs_muon": 0.003906,
+          "delta_vs_g5": -0.0088,
+          "p_vs_g5": 0.003906,
+          "delta_vs_g6": 0.002262,
+          "p_vs_g6": 0.25
+        }
+      },
+      "0.3": {
+        "lambda_1": 0.3,
+        "lambda_2": 0.2,
+        "episodes": [
+          {
+            "r1_scores": {
+              "player_0": 0.3705,
+              "player_1": 0.8879,
+              "player_2": 0.1337,
+              "player_3": 0.1363,
+              "player_4": 0.111
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_0"
+            ],
+            "r2_scores": {
+              "player_1": 1.0,
+              "player_0": 0.0
+            },
+            "winner_player": "player_1",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.701718,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.621831,
+            "test_loss_seeds": [
+              0.616925,
+              0.625534,
+              0.623035
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_1": 0.1113,
+              "player_2": 0.1531,
+              "player_3": 0.3646,
+              "player_4": 0.9377
+            },
+            "promoted_to_r2": [
+              "player_4",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_4": 1.0,
+              "player_3": 0.0
+            },
+            "winner_player": "player_4",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.631526,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.630077,
+            "test_loss_seeds": [
+              0.626606,
+              0.629561,
+              0.634063
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_0": 0.6498,
+              "player_1": 0.7,
+              "player_2": 0.2756,
+              "player_3": 0.7262,
+              "player_4": 0.3
+            },
+            "promoted_to_r2": [
+              "player_3",
+              "player_1"
+            ],
+            "r2_scores": {
+              "player_3": 0.8,
+              "player_1": 0.2
+            },
+            "winner_player": "player_3",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.724613,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.6242,
+            "test_loss_seeds": [
+              0.620713,
+              0.625033,
+              0.626855
+            ]
+          }
+        ],
+        "all_heldout_evaluated": true,
+        "summary": {
+          "n_seeds": 9,
+          "mean_test_loss": 0.625369,
+          "sd_test_loss": 0.004943,
+          "ci_95": [
+            0.622295,
+            0.628383
+          ],
+          "delta_vs_muon": -0.006327,
+          "p_vs_muon": 0.003906,
+          "delta_vs_g5": -0.0088,
+          "p_vs_g5": 0.003906,
+          "delta_vs_g6": 0.002262,
+          "p_vs_g6": 0.25
+        }
+      },
+      "0.2": {
+        "lambda_1": 0.2,
+        "lambda_2": 0.2,
+        "episodes": [
+          {
+            "r1_scores": {
+              "player_0": 0.2806,
+              "player_1": 0.9253,
+              "player_2": 0.1528,
+              "player_3": 0.1404,
+              "player_4": 0.074
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_0"
+            ],
+            "r2_scores": {
+              "player_1": 1.0,
+              "player_0": 0.0
+            },
+            "winner_player": "player_1",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.701718,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.621831,
+            "test_loss_seeds": [
+              0.616925,
+              0.625534,
+              0.623035
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_1": 0.0742,
+              "player_2": 0.1749,
+              "player_3": 0.2738,
+              "player_4": 0.9585
+            },
+            "promoted_to_r2": [
+              "player_4",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_4": 1.0,
+              "player_3": 0.0
+            },
+            "winner_player": "player_4",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.631526,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.630077,
+            "test_loss_seeds": [
+              0.626606,
+              0.629561,
+              0.634063
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_0": 0.6606,
+              "player_1": 0.8,
+              "player_2": 0.2444,
+              "player_3": 0.7127,
+              "player_4": 0.2
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_1": 0.2,
+              "player_3": 0.8
+            },
+            "winner_player": "player_3",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.724613,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.6242,
+            "test_loss_seeds": [
+              0.620713,
+              0.625033,
+              0.626855
+            ]
+          }
+        ],
+        "all_heldout_evaluated": true,
+        "summary": {
+          "n_seeds": 9,
+          "mean_test_loss": 0.625369,
+          "sd_test_loss": 0.004943,
+          "ci_95": [
+            0.622295,
+            0.628383
+          ],
+          "delta_vs_muon": -0.006327,
+          "p_vs_muon": 0.003906,
+          "delta_vs_g5": -0.0088,
+          "p_vs_g5": 0.003906,
+          "delta_vs_g6": 0.002262,
+          "p_vs_g6": 0.25
+        }
+      },
+      "0.1": {
+        "lambda_1": 0.1,
+        "lambda_2": 0.2,
+        "episodes": [
+          {
+            "r1_scores": {
+              "player_0": 0.1907,
+              "player_1": 0.9626,
+              "player_2": 0.1719,
+              "player_3": 0.1445,
+              "player_4": 0.037
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_0"
+            ],
+            "r2_scores": {
+              "player_1": 1.0,
+              "player_0": 0.0
+            },
+            "winner_player": "player_1",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.701718,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.621831,
+            "test_loss_seeds": [
+              0.616925,
+              0.625534,
+              0.623035
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_1": 0.0371,
+              "player_2": 0.1968,
+              "player_3": 0.183,
+              "player_4": 0.9792
+            },
+            "promoted_to_r2": [
+              "player_4",
+              "player_2"
+            ],
+            "r2_scores": {
+              "player_4": 1.0,
+              "player_2": 0.0
+            },
+            "winner_player": "player_4",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.631526,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.630077,
+            "test_loss_seeds": [
+              0.626606,
+              0.629561,
+              0.634063
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_0": 0.6715,
+              "player_1": 0.9,
+              "player_2": 0.2132,
+              "player_3": 0.6993,
+              "player_4": 0.1
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_1": 0.2,
+              "player_3": 0.8
+            },
+            "winner_player": "player_3",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.724613,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.6242,
+            "test_loss_seeds": [
+              0.620713,
+              0.625033,
+              0.626855
+            ]
+          }
+        ],
+        "all_heldout_evaluated": true,
+        "summary": {
+          "n_seeds": 9,
+          "mean_test_loss": 0.625369,
+          "sd_test_loss": 0.004943,
+          "ci_95": [
+            0.622295,
+            0.628383
+          ],
+          "delta_vs_muon": -0.006327,
+          "p_vs_muon": 0.003906,
+          "delta_vs_g5": -0.0088,
+          "p_vs_g5": 0.003906,
+          "delta_vs_g6": 0.002262,
+          "p_vs_g6": 0.25
+        }
+      },
+      "0.0": {
+        "lambda_1": 0.0,
+        "lambda_2": 0.2,
+        "episodes": [
+          {
+            "r1_scores": {
+              "player_0": 0.1008,
+              "player_1": 1.0,
+              "player_2": 0.191,
+              "player_3": 0.1486,
+              "player_4": 0.0
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_2"
+            ],
+            "r2_scores": {
+              "player_1": 0.2,
+              "player_2": 0.8
+            },
+            "winner_player": "player_2",
+            "winner_version": "v2",
+            "rolled_back": false,
+            "r2_effective_val_loss": 0.690669,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.615045,
+            "test_loss_seeds": [
+              0.611246,
+              0.615834,
+              0.618056
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_1": 0.0,
+              "player_2": 0.2187,
+              "player_3": 0.0922,
+              "player_4": 1.0
+            },
+            "promoted_to_r2": [
+              "player_4",
+              "player_2"
+            ],
+            "r2_scores": {
+              "player_4": 1.0,
+              "player_2": 0.0
+            },
+            "winner_player": "player_4",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.631526,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.630077,
+            "test_loss_seeds": [
+              0.626606,
+              0.629561,
+              0.634063
+            ]
+          },
+          {
+            "r1_scores": {
+              "player_0": 0.6823,
+              "player_1": 1.0,
+              "player_2": 0.1819,
+              "player_3": 0.6858,
+              "player_4": 0.0
+            },
+            "promoted_to_r2": [
+              "player_1",
+              "player_3"
+            ],
+            "r2_scores": {
+              "player_1": 0.2,
+              "player_3": 0.8
+            },
+            "winner_player": "player_3",
+            "winner_version": "v1",
+            "rolled_back": true,
+            "r2_effective_val_loss": 0.724613,
+            "heldout_evaluated": true,
+            "test_loss_mean": 0.6242,
+            "test_loss_seeds": [
+              0.620713,
+              0.625033,
+              0.626855
+            ]
+          }
+        ],
+        "all_heldout_evaluated": true,
+        "summary": {
+          "n_seeds": 9,
+          "mean_test_loss": 0.623107,
+          "sd_test_loss": 0.007216,
+          "ci_95": [
+            0.618549,
+            0.627432
+          ],
+          "delta_vs_muon": -0.008589,
+          "p_vs_muon": 0.003906,
+          "delta_vs_g5": -0.011062,
+          "p_vs_g5": 0.003906,
+          "delta_vs_g6": 0.0,
+          "p_vs_g6": 1.0
+        }
+      }
+    }
+  },
+  "lambda_1_flip_points": {
+    "G8": {
+      "run1": [
+        {
+          "from_lambda_1": 0.0,
+          "promoted_to_r2": [
+            "player_1",
+            "player_2"
+          ],
+          "winner": "player_2_v2",
+          "test_loss_mean": 0.615045
+        },
+        {
+          "from_lambda_1": 0.09,
+          "promoted_to_r2": [
+            "player_1",
+            "player_0"
+          ],
+          "winner": "player_1_v1",
+          "test_loss_mean": 0.621831
+        }
+      ],
+      "run2": [
+        {
+          "from_lambda_1": 0.0,
+          "promoted_to_r2": [
+            "player_4",
+            "player_2"
+          ],
+          "winner": "player_4_v1",
+          "test_loss_mean": 0.630077
+        },
+        {
+          "from_lambda_1": 0.12,
+          "promoted_to_r2": [
+            "player_4",
+            "player_3"
+          ],
+          "winner": "player_4_v1",
+          "test_loss_mean": 0.630077
+        }
+      ],
+      "run3": [
+        {
+          "from_lambda_1": 0.0,
+          "promoted_to_r2": [
+            "player_1",
+            "player_3"
+          ],
+          "winner": "player_3_v1",
+          "test_loss_mean": 0.6242
+        },
+        {
+          "from_lambda_1": 0.24,
+          "promoted_to_r2": [
+            "player_1",
+            "player_0"
+          ],
+          "winner": "player_1_v2",
+          "test_loss_mean": 0.639127
+        },
+        {
+          "from_lambda_1": 0.29,
+          "promoted_to_r2": [
+            "player_0",
+            "player_3"
+          ],
+          "winner": "player_3_v1",
+          "test_loss_mean": 0.6242
+        }
+      ]
+    },
+    "G9": {
+      "run1": [
+        {
+          "from_lambda_1": 0.0,
+          "promoted_to_r2": [
+            "player_1",
+            "player_2"
+          ],
+          "winner": "player_2_v2",
+          "test_loss_mean": 0.615045
+        },
+        {
+          "from_lambda_1": 0.09,
+          "promoted_to_r2": [
+            "player_1",
+            "player_0"
+          ],
+          "winner": "player_1_v1",
+          "test_loss_mean": 0.621831
+        }
+      ],
+      "run2": [
+        {
+          "from_lambda_1": 0.0,
+          "promoted_to_r2": [
+            "player_4",
+            "player_2"
+          ],
+          "winner": "player_4_v1",
+          "test_loss_mean": 0.630077
+        },
+        {
+          "from_lambda_1": 0.12,
+          "promoted_to_r2": [
+            "player_4",
+            "player_3"
+          ],
+          "winner": "player_4_v1",
+          "test_loss_mean": 0.630077
+        }
+      ],
+      "run3": [
+        {
+          "from_lambda_1": 0.0,
+          "promoted_to_r2": [
+            "player_1",
+            "player_3"
+          ],
+          "winner": "player_3_v1",
+          "test_loss_mean": 0.6242
+        },
+        {
+          "from_lambda_1": 0.36,
+          "promoted_to_r2": [
+            "player_3",
+            "player_0"
+          ],
+          "winner": "player_3_v1",
+          "test_loss_mean": 0.6242
+        }
+      ]
+    }
+  },
+  "component_decomposition": {
+    "G5_vanilla_no_rollback": {
+      "steps": 8200,
+      "n_seeds": 9,
+      "mean_test_loss": 0.634169,
+      "sd_test_loss": 0.00571,
+      "ci_95": [
+        0.63084,
+        0.637908
+      ],
+      "delta_vs_muon": 0.002473,
+      "p_vs_muon": 0.210938,
+      "delta_vs_g5": 0.0,
+      "p_vs_g5": 1.0,
+      "delta_vs_g6": 0.011062,
+      "p_vs_g6": 0.003906
+    },
+    "G5_plus_VersionTree": {
+      "steps": 8200,
+      "n_seeds": 9,
+      "mean_test_loss": 0.630345,
+      "sd_test_loss": 0.008633,
+      "ci_95": [
+        0.625036,
+        0.635756
+      ],
+      "delta_vs_muon": -0.001351,
+      "p_vs_muon": 0.59375,
+      "delta_vs_g5": -0.003824,
+      "p_vs_g5": 0.03125,
+      "delta_vs_g6": 0.007237,
+      "p_vs_g6": 0.03125,
+      "episodes": [
+        {
+          "episode": 1,
+          "player_id": "player_1",
+          "g5_no_rb_version": "v2",
+          "g5_no_rb_test_loss": 0.629791,
+          "g5_vt_version": "v1",
+          "rolled_back": true,
+          "g5_vt_test_loss": 0.621831,
+          "rollback_test_gain": 0.00796
+        },
+        {
+          "episode": 2,
+          "player_id": "player_4",
+          "g5_no_rb_version": "v2",
+          "g5_no_rb_test_loss": 0.63359,
+          "g5_vt_version": "v1",
+          "rolled_back": true,
+          "g5_vt_test_loss": 0.630077,
+          "rollback_test_gain": 0.003513
+        },
+        {
+          "episode": 3,
+          "player_id": "player_1",
+          "g5_no_rb_version": "v2",
+          "g5_no_rb_test_loss": 0.639127,
+          "g5_vt_version": "v2",
+          "rolled_back": false,
+          "g5_vt_test_loss": 0.639127,
+          "rollback_test_gain": 0.0
+        }
+      ]
+    },
+    "G6_ASHA_plus_VersionTree": {
+      "steps": 6200,
+      "n_seeds": 9,
+      "mean_test_loss": 0.623107,
+      "sd_test_loss": 0.007216,
+      "ci_95": [
+        0.618549,
+        0.627432
+      ],
+      "delta_vs_muon": -0.008589,
+      "p_vs_muon": 0.003906,
+      "delta_vs_g5": -0.011062,
+      "p_vs_g5": 0.003906,
+      "delta_vs_g6": 0.0,
+      "p_vs_g6": 1.0
+    },
+    "G8_OptionASHA_lambda1_0.5": {
+      "steps": 6200,
+      "n_seeds": 9,
+      "mean_test_loss": 0.625369,
+      "sd_test_loss": 0.004943,
+      "ci_95": [
+        0.622295,
+        0.628383
+      ],
+      "delta_vs_muon": -0.006327,
+      "p_vs_muon": 0.003906,
+      "delta_vs_g5": -0.0088,
+      "p_vs_g5": 0.003906,
+      "delta_vs_g6": 0.002262,
+      "p_vs_g6": 0.25
+    },
+    "G8_OptionASHA_lambda1_0.2": {
+      "steps": 6200,
+      "n_seeds": 9,
+      "mean_test_loss": 0.625369,
+      "sd_test_loss": 0.004943,
+      "ci_95": [
+        0.622295,
+        0.628383
+      ],
+      "delta_vs_muon": -0.006327,
+      "p_vs_muon": 0.003906,
+      "delta_vs_g5": -0.0088,
+      "p_vs_g5": 0.003906,
+      "delta_vs_g6": 0.002262,
+      "p_vs_g6": 0.25
+    },
+    "G4_free_peer_review": {
+      "steps": 8200,
+      "n_seeds": 9,
+      "mean_test_loss": 0.618996,
+      "sd_test_loss": 0.005809,
+      "ci_95": [
+        0.615478,
+        0.622603
+      ],
+      "delta_vs_muon": -0.0127,
+      "p_vs_muon": 0.003906,
+      "delta_vs_g5": -0.015173,
+      "p_vs_g5": 0.003906,
+      "delta_vs_g6": -0.004112,
+      "p_vs_g6": 0.0625
+    },
+    "incremental_deltas": {
+      "VersionTree_alone_on_G5": {
+        "delta_test_loss": -0.003824,
+        "p_value": 0.03125,
+        "compute_change_pct": 0.0
+      },
+      "ASHA_pruning_on_G5_VT": {
+        "delta_test_loss": -0.007237,
+        "p_value": 0.03125,
+        "compute_change_pct": -24.39
+      },
+      "LMSR_market_lambda1_0.5_vs_G6": {
+        "delta_test_loss": 0.002262,
+        "p_value": 0.25,
+        "compute_change_pct": 0.0
+      },
+      "LMSR_market_lambda1_0.2_vs_G6": {
+        "delta_test_loss": 0.002262,
+        "p_value": 0.25,
+        "compute_change_pct": 0.0
+      }
+    },
+    "g4_vt_check": [
+      {
+        "episode": 1,
+        "g4_best_v2": "player_2",
+        "best_effective_with_vt": "player_2",
+        "best_effective_version": "v2",
+        "differs": false
+      },
+      {
+        "episode": 2,
+        "g4_best_v2": "player_3",
+        "best_effective_with_vt": "player_4",
+        "best_effective_version": "v1",
+        "differs": true
+      },
+      {
+        "episode": 3,
+        "g4_best_v2": "player_4",
+        "best_effective_with_vt": "player_4",
+        "best_effective_version": "v2",
+        "differs": false
+      }
+    ]
+  }
+}

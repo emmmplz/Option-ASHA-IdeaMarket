@@ -1,0 +1,51 @@
+# Benchmark A Focused Validation Config (Subagent-Driven + Intel Arc A750)
+experiment:
+  name: "benchmark_a_focused"
+  benchmark: "synthetic_multiclass"
+  n_players: 5
+  n_critics: 8
+  critic_roles:
+    - "novelty"
+    - "novelty"
+    - "theoretical_soundness"
+    - "theoretical_soundness"
+    - "empirical_feasibility"
+    - "empirical_feasibility"
+    - "high_variance_vc"
+    - "high_variance_vc"
+  n_repeats: 3
+  held_out_seeds: [42, 123, 456]
+
+compute:
+  device: "auto" # prefers xpu -> cuda -> cpu
+  amp_dtype: "bfloat16"
+  iso_step_budget: 24000
+  wall_clock_multiplier: 1.5 # max rung time = 1.5x Muon baseline
+
+asha:
+  eta: 2
+  rungs: [50, 200, 800, 3200]
+  market_weights: [0.8, 0.5, 0.2, 0.0] # lambda_k per rung
+  rollback_tolerance: 0.005 # delta for monotonic version-tree protection
+  max_traceback_repairs: 2
+
+market:
+  initial_capital: 100.0
+  min_capital_floor: 20.0
+  vanilla_max_bet: 25.0
+  lmsr_liquidity_ratio: 0.20 # b = 20% of total pool
+  kelly_alpha: 0.25
+  option_convexity_gamma: 1.0
+
+model_task:
+  n_classes: 16
+  input_dim: 64
+  seq_len: 16
+  d_model: 128
+  n_heads: 4
+  n_layers: 2
+  batch_size: 256
+  n_train: 40000
+  n_val: 5000
+  n_test: 5000
+  data_seed: 2026

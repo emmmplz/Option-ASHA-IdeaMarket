@@ -1,0 +1,25 @@
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local runtime job queue & logs
+jobs/
+*.log
+
+# Environment secrets & IDE configs
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

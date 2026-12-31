@@ -1,0 +1,176 @@
+{
+  "run_id": "run2",
+  "round": 1,
+  "critics": [
+    {
+      "critic_id": "critic_00",
+      "role": "novelty",
+      "episode": 2,
+      "round": 1,
+      "scores": {
+        "Ep2_Idea_A": 8,
+        "Ep2_Idea_B": 9,
+        "Ep2_Idea_C": 7,
+        "Ep2_Idea_D": 5,
+        "Ep2_Idea_E": 7
+      },
+      "subjective_probs": {
+        "Ep2_Idea_A": 0.48,
+        "Ep2_Idea_B": 0.62,
+        "Ep2_Idea_C": 0.42,
+        "Ep2_Idea_D": 0.16,
+        "Ep2_Idea_E": 0.34
+      },
+      "vanilla_bets": {
+        "Ep2_Idea_A": 20,
+        "Ep2_Idea_B": 25,
+        "Ep2_Idea_C": 15,
+        "Ep2_Idea_D": 0,
+        "Ep2_Idea_E": 10
+      },
+      "critiques": {
+        "Ep2_Idea_A": "Combining AdaBelief-style gradient-innovation variance with scale-invariant Levenberg-Marquardt damping (0.5*mean(sqrt(h_hat))) is a genuinely clever, hyperparameter-light curvature proxy prior to Polar Express. Verify whether pre-NS diagonal scaling distorts the Euclidean polar geometry or if moving it to a symmetric pullback improves conditioning further.",
+        "Ep2_Idea_B": "Replacing Frobenius normalization with a warm-started 1-step Rayleigh-quotient spectral-norm estimate directly tackles the root cause of 1/sqrt(rank) shrinkage before Newton-Schulz, making this the most genuinely novel idea in the batch. Monitor whether a single power-iteration step lags during fast singular-vector rotation and whether the 0.08*X_0 residual helps or dilutes the polar direction.",
+        "Ep2_Idea_C": "Using Adan's gradient-difference lookahead preserves rotational equivariance before Polar Express, giving a theoretically cleaner matrix-space momentum input than elementwise preconditioners. Its novelty is moderate as a synthesis of known components, so check whether the extra (g_t - g_{t-1}) EMA meaningfully accelerates convergence over standard Nesterov on noisy mini-batches.",
+        "Ep2_Idea_D": "Stacking stateless row-RMS balancing with a LAMB-style layerwise trust ratio relative to initial weight norm ||W_0||_F reads mainly as a combination of familiar heuristics rather than a new algorithmic mechanism. Anchoring the trust ratio to ||W_0||_F also risks arbitrary step-size drift as weight norms evolve under weight decay.",
+        "Ep2_Idea_E": "Integrating single-pass MARS/STORM gradient-difference variance reduction with sync-free norm clipping (0.5*||g_t||) into Muon's momentum buffer is a principled front-end improvement for stabilizing the nonlinear polar map. Replacing standard NS5 with a non-stationary Polar quintic schedule would likely unlock more gain from the cleaner momentum estimate."
+      }
+    },
+    {
+      "critic_id": "critic_01",
+      "role": "novelty",
+      "episode": 2,
+      "round": 1,
+      "scores": {
+        "Ep2_Idea_A": 6,
+        "Ep2_Idea_B": 8,
+        "Ep2_Idea_C": 7,
+        "Ep2_Idea_D": 3,
+        "Ep2_Idea_E": 5
+      },
+      "subjective_probs": {
+        "Ep2_Idea_A": 0.42,
+        "Ep2_Idea_B": 0.65,
+        "Ep2_Idea_C": 0.48,
+        "Ep2_Idea_D": 0.16,
+        "Ep2_Idea_E": 0.34
+      },
+      "vanilla_bets": {
+        "Ep2_Idea_A": 15,
+        "Ep2_Idea_B": 25,
+        "Ep2_Idea_C": 18,
+        "Ep2_Idea_D": 0,
+        "Ep2_Idea_E": 8
+      },
+      "critiques": {
+        "Ep2_Idea_A": "The scale-invariant Levenberg-Marquardt damping floor (0.5*mean(sqrt(h_hat))) around AdaBelief-style innovation variance is a thoughtful stabilizer, though applying elementwise preconditioning before polar projection still breaks rotational equivariance compared to a metric-pullback formulation.",
+        "Ep2_Idea_B": "Most structurally original proposal in Episode 2: warm-started 1-step Rayleigh-quotient spectral-norm estimation directly fixes the Frobenius 1/sqrt(rank) shrinkage bottleneck in polynomial polar iteration rather than layering external wrappers. The 0.92/0.08 polar-residual blend is slightly ad-hoc and worth ablating against exact Rayleigh-scaled Polar-5.",
+        "Ep2_Idea_C": "Pairing Adan's gradient-difference lookahead with Polar Express is mathematically clean because the lookahead remains rotationally equivariant with orthogonalization, even if it is an incremental combination of known primitives. Under ill-conditioned minibatch noise, watch whether the raw (g_t - g_{t-1}) term destabilizes the leading singular directions before orthogonalization.",
+        "Ep2_Idea_D": "Recombines off-the-shelf components—stateless row-RMS balancing, Nesterov-NS, and a clamped trust ratio anchored to initialization norm ||W_0||_F—with minimal structural novelty. Replace the static W_0-relative scaling with a theoretically grounded dual-norm or spectral-step calibration.",
+        "Ep2_Idea_E": "MARS/STORM variance-reduced momentum paired with standard 5-step Newton-Schulz is a known incremental combo, though sync-free clipping at 0.5*||g_t|| is a sensible engineering guard against gradient-difference spikes. Upgrading from static NS to a non-stationary polar schedule would better target ill-conditioning without sacrificing rotational equivariance."
+      }
+    },
+    {
+      "critic_id": "critic_02",
+      "role": "theoretical_soundness",
+      "episode": 2,
+      "round": 1,
+      "scores": {
+        "Ep2_Idea_A": 7,
+        "Ep2_Idea_B": 9,
+        "Ep2_Idea_C": 8,
+        "Ep2_Idea_D": 5,
+        "Ep2_Idea_E": 7
+      },
+      "subjective_probs": {
+        "Ep2_Idea_A": 0.34,
+        "Ep2_Idea_B": 0.62,
+        "Ep2_Idea_C": 0.48,
+        "Ep2_Idea_D": 0.14,
+        "Ep2_Idea_E": 0.30
+      },
+      "vanilla_bets": {
+        "Ep2_Idea_A": 10,
+        "Ep2_Idea_B": 22,
+        "Ep2_Idea_C": 18,
+        "Ep2_Idea_D": 2,
+        "Ep2_Idea_E": 8
+      },
+      "critiques": {
+        "Ep2_Idea_A": "Innovation-variance preconditioning with scale-invariant Levenberg-Marquardt damping bounds the preconditioner condition number well and pairs effectively with Polar Express. However, applying entrywise diagonal scaling pre-projection breaks rotational equivariance and forfeits a strict inner-product descent guarantee without an outer metric pullback.",
+        "Ep2_Idea_B": "Estimating the leading singular value via warm-started Rayleigh-quotient power iteration (||X^T X v|| / ||X v||) eliminates Frobenius 1/sqrt(rank) shrinkage while preserving exact rotational equivariance, and the 0.92/0.08 residual convexly guarantees strict descent. The main stability risk is a momentary spectral-norm underestimate during rapid subspace rotation causing quintic overshoot above 1, though the 6% margin mitigates it.",
+        "Ep2_Idea_C": "Adan-style gradient-difference lookahead before non-stationary Polar Express preserves full rotational equivariance and exact spectral-norm steepest-descent geometry while accelerating progress along ill-conditioned ravines. Because raw (g_t - g_{t-1}) is unclipped, high-frequency batch noise can inject variance into small singular directions amplified by Polar Express.",
+        "Ep2_Idea_D": "Stateless per-step row-RMS balancing before momentum mixes inconsistently scaled gradients across time without a valid dual metric pullback, and anchoring a LAMB trust ratio to ||W_0||_F conflates natural weight growth with optimal step size. Relying on static 5-step Newton-Schulz also leaves the tiny-singular-value ill-conditioning bottleneck unaddressed.",
+        "Ep2_Idea_E": "Single-pass MARS/STORM variance reduction with sync-free norm clipping at 0.5*||g_t|| is rotationally equivariant, maintains clean descent geometry, and neatly avoids the noise amplification of unclipped gradient differences. It is primarily limited on an ill-conditioned benchmark by using static 5-step Newton-Schulz instead of a non-stationary Polar Express quintic schedule."
+      }
+    },
+    {
+      "critic_id": "critic_03",
+      "role": "theoretical_soundness",
+      "episode": 2,
+      "round": 1,
+      "scores": {
+        "Ep2_Idea_A": 8,
+        "Ep2_Idea_B": 9,
+        "Ep2_Idea_C": 7,
+        "Ep2_Idea_D": 6,
+        "Ep2_Idea_E": 6
+      },
+      "subjective_probs": {
+        "Ep2_Idea_A": 0.60,
+        "Ep2_Idea_B": 0.72,
+        "Ep2_Idea_C": 0.44,
+        "Ep2_Idea_D": 0.28,
+        "Ep2_Idea_E": 0.30
+      },
+      "vanilla_bets": {
+        "Ep2_Idea_A": 20,
+        "Ep2_Idea_B": 25,
+        "Ep2_Idea_C": 12,
+        "Ep2_Idea_D": 6,
+        "Ep2_Idea_E": 7
+      },
+      "critiques": {
+        "Ep2_Idea_A": "Scale-invariant Levenberg-Marquardt damping with gradient-innovation variance prevents explosive small-denominator scaling and pairs strongly with non-stationary Polar Express on ill-conditioned spectra. However, applying elementwise preconditioning before polar projection without a symmetric pullback tilts the descent metric, and the division should stay in fp32 with a >=1.02 Frobenius safety margin for bf16 NS stability.",
+        "Ep2_Idea_B": "Estimating the leading singular value via warm-started power iteration with a 6% safety margin eliminates Frobenius 1/sqrt(rank) shrinkage while keeping bf16 inputs safely inside the 5-step Polar quintic convergence basin, and the 0.92/0.08 residual strictly preserves descent. Monitor 1-step Rayleigh lag on abrupt gradient rotations, where an underestimated spectral norm could cause early-step quintic overshoot.",
+        "Ep2_Idea_C": "Adan-style gradient-difference lookahead preserves exact rotational equivariance and pairs cleanly with non-stationary Polar Express to handle both curvature and ill-conditioned spectra. The main risk is that raw (g_t - g_{t-1}) differences amplify mini-batch noise before orthogonalization, so keep the difference EMA in fp32 and use a conservative beta2 decay.",
+        "Ep2_Idea_D": "Stateless row-RMS balancing and the clamped layerwise trust ratio preserve descent direction safely in bf16, but omitting column balancing and retaining stationary 5-step NS leaves small singular values in [0.01, 1] under-amplified. Anchoring the trust ratio to ||W_0||_F can also distort relative learning rates across differently scaled layers; upgrading to a non-stationary polar quintic would help most.",
+        "Ep2_Idea_E": "Sync-free norm clipping on the MARS/STORM gradient-difference term is a sound variance-reduction guard that preserves rotational equivariance and prevents spike-induced momentum blow-up. Still, relying on standard stationary 5-step NS without spectral preconditioning leaves ill-conditioned singular spectra unaddressed; keep the difference buffer in fp32 and consider a sharper polar quintic schedule."
+      }
+    },
+    {
+      "critic_id": "critic_04",
+      "role": "empirical_feasibility",
+      "episode": 2,
+      "round": 1,
+      "scores": {
+        "Ep2_Idea_A": 8,
+        "Ep2_Idea_B": 8,
+        "Ep2_Idea_C": 7,
+        "Ep2_Idea_D": 6,
+        "Ep2_Idea_E": 7
+      },
+      "subjective_probs": {
+        "Ep2_Idea_A": 0.58,
+        "Ep2_Idea_B": 0.62,
+        "Ep2_Idea_C": 0.42,
+        "Ep2_Idea_D": 0.30,
+        "Ep2_Idea_E": 0.38
+      },
+      "vanilla_bets": {
+        "Ep2_Idea_A": 20,
+        "Ep2_Idea_B": 22,
+        "Ep2_Idea_C": 12,
+        "Ep2_Idea_D": 8,
+        "Ep2_Idea_E": 10
+      },
+      "critiques": {
+        "Ep2_Idea_A": "Strong empirical candidate: AdaBelief-style innovation variance with the scale-invariant 0.5*mean(sqrt(h_hat)) LM damping bounds dynamic range safely out-of-the-box before Polar Express. Main overhead is one extra full-matrix EMA state and reduction, which should stay well inside the A750 XPU wall-clock caps on a 2-layer Transformer.",
+        "Ep2_Idea_B": "Highest upside-to-cost ratio: a warm-started 1-step Rayleigh-quotient matvec adds negligible overhead vs 5 NS matmuls while fixing Muon's 1/sqrt(rank) Frobenius shrinkage before the non-stationary Polar quintic. Monitor whether the 6% safety margin ever underestimates sigma_1 during abrupt gradient shifts, which can destabilize high-gain early quintic steps.",
+        "Ep2_Idea_C": "Rotationally equivariant Adan lookahead pairs cleanly with non-stationary Polar Express, though storing both g_{t-1} and v_t raises state memory bandwidth on A750 XPU. Without variance preconditioning or clipping on (g_t - g_{t-1}), mini-batch noise spikes on an ill-conditioned task could slightly degrade polar direction stability.",
+        "Ep2_Idea_D": "Very lightweight and safe with zero extra persistent state beyond Muon, making it unlikely to hit runtime or memory bottlenecks. However, stateless row-RMS on raw gradients is noisier than EMA-smoothed statistics, and keeping stationary 5-step NS leaves ill-conditioning gains on the table compared to Polar-Express competitors.",
+        "Ep2_Idea_E": "Sync-free 0.5*||g_t|| clipping of the STORM gradient-difference term is practical for XPU execution and should prevent batch-noise blowups. That said, using standard stationary 5-step NS without preconditioning or non-stationary quintic coefficients limits its ceiling against Muon on an ill-conditioned benchmark."
+      }
+    }
+  ]
+}

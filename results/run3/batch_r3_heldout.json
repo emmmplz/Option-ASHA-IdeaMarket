@@ -1,0 +1,40 @@
+{
+  "batch_id": "run3_r3_heldout",
+  "stage": "run3_round3_finalists_3seed_heldout",
+  "output_path": "results/run3/eval_r3_heldout.json",
+  "candidates": [
+    {
+      "candidate_id": "run3_player_3_v1_r3_g6_g8_g9",
+      "player_id": "player_3",
+      "version_id": "v1",
+      "code_file": "results/run3/code/player_3_v1.py",
+      "steps": 3200,
+      "seeds": [42, 123, 456],
+      "eval_held_out": true,
+      "max_wall_seconds": 340.0,
+      "hard_timeout_sec": 480
+    },
+    {
+      "candidate_id": "run3_player_4_v2_r3_g4",
+      "player_id": "player_4",
+      "version_id": "v2",
+      "code_file": "results/run3/code/player_4_v2.py",
+      "steps": 3200,
+      "seeds": [42, 123, 456],
+      "eval_held_out": true,
+      "max_wall_seconds": 340.0,
+      "hard_timeout_sec": 480
+    },
+    {
+      "candidate_id": "run3_player_1_v2_r3_g5",
+      "player_id": "player_1",
+      "version_id": "v2",
+      "code_file": "results/run3/code/player_1_v2.py",
+      "steps": 3200,
+      "seeds": [42, 123, 456],
+      "eval_held_out": true,
+      "max_wall_seconds": 340.0,
+      "hard_timeout_sec": 480
+    }
+  ]
+}
