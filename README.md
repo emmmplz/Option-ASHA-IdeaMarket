@@ -112,6 +112,10 @@ python scripts/phase1_baseline.py
 
 ---
 
+## Main Contributors
+
+- **Lizao Peng**, **Haodong Wen** — IIIS, Tsinghua University
+
 ## License
 
 This project is released under the [MIT License](LICENSE).
